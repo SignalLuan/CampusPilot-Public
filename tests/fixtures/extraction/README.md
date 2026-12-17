@@ -1,5 +1,7 @@
-# Extraction validator fixtures
+**简体中文** · [English](README.en.md)
 
-`valid-sysu.json` is a manually assembled contract-format derivative of the public text in `data/samples/001_SYSU_1697/source.txt`, for offline validator regression only. It is not model output, a new real source record, or a replacement for the immutable `expected.json` annotation.
+# 抽取校验样例
 
-`synthetic-unknown-source.txt` and `synthetic-unknown.json` are deliberately synthetic fixtures. They test missing information and paragraph boundaries. They do not describe a real opportunity. Negative cases in the test script mutate temporary copies of these fixtures; no additional real records are fabricated.
+`valid-sysu.json` 根据公开文本 `data/samples/001_SYSU_1697/source.txt` 手工整理成契约格式，仅用于离线回归。它并非模型输出或新的真实记录，也不替换原有的 `expected.json` 标注。
+
+`synthetic-unknown-source.txt` 与 `synthetic-unknown.json` 为虚构样例，用来检查信息缺失和段落边界。反例测试只修改临时副本，不会创建新的真实机会记录。

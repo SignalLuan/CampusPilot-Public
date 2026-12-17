@@ -1,3 +1,5 @@
+**简体中文** · [English](IMPORT_COMPLETENESS_CONTRACT.en.md)
+
 # 实际导入与完整性检查契约
 
 每次导入检查正文、图片、附件和链接，展示可读范围、缺口与日期冲突。模型配置见[自动活动报告](AUTOMATIC_ACTIVITY_REPORT.md)。

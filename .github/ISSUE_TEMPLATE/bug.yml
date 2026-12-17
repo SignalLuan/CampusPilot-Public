@@ -2,6 +2,10 @@ name: 问题反馈
 description: 记录可复现的问题和影响
 title: "[问题] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **简体中文** · [English](https://github.com/SignalLuan/CampusPilot-Public/issues/new?template=bug_en.yml)
   - type: textarea
     id: reproduction
     attributes:

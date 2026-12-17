@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md)
+
 # 核验与回放材料
 
 `conditions.json` 是20条合成行为契约，固定日期和输入，验证规则的边界、未知与引用成员关系；不是人工金标准，不代表真实通知准确率。运行 `python scripts/evaluate_conditions.py --output runtime_data/condition-eval.json`，不需要Key、不访问网络。

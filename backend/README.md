@@ -1,6 +1,10 @@
+**简体中文** · [English](README.en.md)
+
 # CampusPilot 后端
 
 FastAPI提供公开查询、受限导入、自动更新、账号隔离、个人方向、独立助理与确认后的项目任务。运行库使用SQLite；当前仍为本机原型，公网部署需要单独验收。
+
+[环境变量与配置示例](../docs/CONFIGURATION.md)
 
 ## 新克隆启用账号模式
 

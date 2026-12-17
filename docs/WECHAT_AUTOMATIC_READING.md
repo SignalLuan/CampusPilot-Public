@@ -1,3 +1,5 @@
+**简体中文** · [English](WECHAT_AUTOMATIC_READING.en.md)
+
 # 公众号公开文章读取
 
 当前API由`SharedPublicBrowser`复用`collection.browser.fetch_wechat_browser`，与自动发现使用同一项目独立Chrome。手动导入微信文章优先用该读取器；自动文章直接复用已验证并保存的正文快照，再进入相同资源/OCR/报告流程。无需粘贴正文，不依赖用户微信登录。

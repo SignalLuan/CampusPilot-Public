@@ -1,3 +1,5 @@
+**简体中文** · [English](EXTRACTION_CONTRACT.en.md)
+
 # 校园机会抽取契约 V2
 
 ## 核心信息优先的增量验证

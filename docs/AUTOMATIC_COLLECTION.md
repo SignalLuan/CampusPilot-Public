@@ -1,3 +1,5 @@
+**简体中文** · [English](AUTOMATIC_COLLECTION.en.md)
+
 # 固定来源自动更新
 
 ## 当前版本：每小时发现，统一队列立即分析

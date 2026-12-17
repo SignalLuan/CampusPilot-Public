@@ -1,3 +1,5 @@
+**简体中文** · [English](API_PREVIEW_CONTRACT.en.md)
+
 # 本地只读机会预览接口
 
 保留原标题、报名截止与活动时间的用途和精度，未知值不补造。列表和详情 item 增加 `deadline_conflict: boolean`（默认 false）；已登记参考标注明确提示多个申请日期不一致时，摘要的 `application_deadline` 返回 null、时效为 unknown，页面显示“日期存在冲突，请核对原文”，详情保留各日期。该标记基于现有参考备注的保守识别，不代表通用冲突检测或事实审核已完成。不同岗位或阶段具有多个日期，本身不构成冲突。

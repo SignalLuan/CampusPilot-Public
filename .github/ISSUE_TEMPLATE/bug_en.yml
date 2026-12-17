@@ -1,0 +1,26 @@
+name: Bug report (English)
+description: Describe a reproducible problem and its impact
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [简体中文](https://github.com/SignalLuan/CampusPilot-Public/issues/new?template=bug.yml) · **English**
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce and environment
+      description: Include versions, relevant settings and sanitized input. Omit keys and private text.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Actual and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and impact
+      description: Attach sanitized logs, a request_id, screenshots or a minimal example. Explain which tasks are affected.

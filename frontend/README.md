@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md)
+
 # CampusPilot 前端
 
 Next.js中文页面通过本机FastAPI读取实际数据，包含公开机会、账号、个人方向、来源订阅、独立通知助理与行动中心。当前能力与限制见[项目入口](../README.md)。

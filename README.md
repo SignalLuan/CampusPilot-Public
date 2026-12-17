@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md)
+
 # CampusPilot · 校园机会助手
 
 在一篇很长的通知里，学生通常先找三个答案。**我能参加吗？什么时候截止？现在要准备什么？** CampusPilot 把这些信息和原文放在一起，再根据个人目标推荐机会，把选中的通知整理成可确认的任务清单。
@@ -5,8 +7,6 @@
 [功能演示](#功能演示) · [本机运行](#本机运行) · [技术文档](docs/README.md) · [反馈问题](CONTRIBUTING.md)
 
 欢迎开发者在 [Issues](https://github.com/SignalLuan/CampusPilot-Public/issues) 中分享想法，提出改进建议！
-
-Have an idea for improving CampusPilot? We’d love to hear from you in [Issues](https://github.com/SignalLuan/CampusPilot-Public/issues)!
 
 ## 功能演示
 
@@ -63,7 +63,7 @@ npm run dev
 | --- | --- |
 | [Next.js 前端](frontend/README.md) | 页面交互、同源代理、报告与原文对照 |
 | [FastAPI 后端](backend/README.md) | 账号与权限、文章读取、规则匹配、模型调用和任务确认 |
-| [数据契约](contracts/) 与 [测试样本](data/) | 统一字段、校验来源、离线回归 |
+| [数据契约](contracts/) 与 [测试样本](data/README.md) | 统一字段、校验来源、离线回归 |
 | [脚本](scripts/) | 采集任务、数据检查与评测 |
 
 后台采集需单独启用。来源可能漏读，OCR 和模型也可能误判。资格、日期及报名方式请以发布单位最新通知为准。
