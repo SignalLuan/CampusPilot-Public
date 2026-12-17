@@ -4,6 +4,10 @@
 
 [功能演示](#功能演示) · [本机运行](#本机运行) · [技术文档](docs/README.md) · [反馈问题](CONTRIBUTING.md)
 
+欢迎开发者在 [Issues](https://github.com/SignalLuan/CampusPilot-Public/issues) 中分享想法，提出改进建议！
+
+Have an idea for improving CampusPilot? We’d love to hear from you in [Issues](https://github.com/SignalLuan/CampusPilot-Public/issues)!
+
 ## 功能演示
 
 下图是应用内的功能引导，使用示例数据。点击图片打开对应的 12 秒视频。
