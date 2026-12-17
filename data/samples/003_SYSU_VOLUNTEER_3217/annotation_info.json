@@ -1,0 +1,57 @@
+{
+  "candidate_id": "C07",
+  "review_basis": "Official public article text read by AI agent; evidence checked against privacy-screened saved source; human review remains pending.",
+  "field_uncertainties": [
+    "no application deadline stated",
+    "individual shift sentences omit year",
+    "multiple shifts and 或 do not establish a mandatory continuous event period",
+    "approximate role count and unknown cross-role overlap prevent exact aggregate capacity",
+    "no confirmed workload, fees or material list",
+    "contacts deliberately redacted",
+    "single location field left null; all role-specific locations preserved separately to avoid concatenating non-contiguous source text"
+  ],
+  "roles": [
+    {
+      "role": "毕业照志愿者",
+      "work_time_raw": "工作时间：6月24日上午7-11点 ；",
+      "location_raw": "工作地点：东校园图书馆门前 ；",
+      "capacity_raw": "人数：7人；",
+      "duties_raw": "主要工作职责：需要2人拍摄花絮（能自带设备，有拍摄经验），其余人员协助组织毕业照。"
+    },
+    {
+      "role": "学院毕业典礼志愿者",
+      "work_time_raw": "工作时间：6月24日下午13-17点 ；",
+      "location_raw": "工作地点：东校园化学材料综合楼 ；",
+      "capacity_raw": "人数：10人；",
+      "duties_raw": "主要工作职责：协助毕业典礼的组织工作。其中4人引导上台 ，2人担任礼仪，4人协助现场秩序。"
+    },
+    {
+      "role": "学位服回收志愿者",
+      "work_time_raw": "工作时间： 6月24日16-18点，6月25日9-17点， 6月26日9-17点或6月27日9-12点。",
+      "location_raw": "工作地点：计算机学院楼A101；",
+      "capacity_raw": "人数：10 人；",
+      "duties_raw": "主要工作职责：协助清点、回收、整理各班上交的学位服。"
+    },
+    {
+      "role": "档案整理志愿者",
+      "work_time_raw": "工作时间：7月2日9-16点",
+      "location_raw": "工作地点：东校园行政楼",
+      "capacity_raw": "人数：约40人；",
+      "duties_raw": "主要工作职责：协助整理毕业生档案。"
+    }
+  ],
+  "benefit_raw": "学院将根据工作时长、工作强度和工作表现，给志愿者出具公益服务证明。",
+  "reviewer_focus": [
+    "all four numbered conditions intact",
+    "student eligibility does not imply college restriction",
+    "photography condition applies to two-person subrole",
+    "no invented application cutoff or per-person total hours"
+  ],
+  "sample_id": "003_SYSU_VOLUNTEER_3217",
+  "reference_type": "ai_assisted_reference",
+  "human_review_status": "pending",
+  "model_tested": false,
+  "schema": "contracts/opportunity-extraction.schema.json",
+  "source_file": "source.txt",
+  "annotation_file": "annotation.v2.json"
+}

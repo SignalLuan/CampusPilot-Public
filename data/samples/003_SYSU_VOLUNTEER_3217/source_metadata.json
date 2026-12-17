@@ -1,0 +1,52 @@
+{
+  "source_url": "https://cse.sysu.edu.cn/article/3217",
+  "retrieved_at_utc": "2026-11-25T17:02:15Z",
+  "published_date": "2025-06-04",
+  "http_status": 200,
+  "source_scope": "核对官网通知完整必要正文，包括全部四岗的原始时间、地点、人数和职责、四条报名条件、问卷及工作群说明、后续录用沟通、公益服务证明和公开联系人。分别保留邮箱可见文字与HTML链接目标差异。标题年份不补进未写年份的班次，岗位人数不相加，服务时间不充当报名截止。",
+  "source_access": {
+    "method": "ordinary unauthenticated Invoke-WebRequest with Mozilla/5.0 User-Agent",
+    "authentication_used": false,
+    "full_response_html_processed_in_memory_only": true,
+    "selected_article_html_saved_only_in_ignored_runtime_data": true
+  },
+  "privacy_screening": {
+    "status": "public_notice_scope_screened",
+    "reviewer": "AI agent; human review pending",
+    "authorization": "User explicitly authorized extracting official public notice roles, rules, dates, links, public application contacts and necessary image text.",
+    "removed": [
+      "网页导航、页脚、网页分享二维码等非通知正文内容。",
+      "非报名联系人的网页发布人署名；功能性发布单位与正文联系人保留。"
+    ],
+    "preserved": [
+      "institutional publisher",
+      "official source and application URLs",
+      "substantive eligibility and business rules",
+      "official public application contact names, phones and visible email"
+    ],
+    "images_read": false,
+    "qr_codes_decoded": false,
+    "applicant_or_private_materials_accessed": false
+  },
+  "source_use_scope": "Selected necessary excerpts for local reference verification; no republication license was established and no public publishing or external form visit was performed.",
+  "source_text_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+  "annotation_status": "reference_reviewed",
+  "annotation_method": "ai_assisted_reference",
+  "human_review_status": "pending",
+  "model_tested": false,
+  "full_html_saved": false,
+  "attachments_downloaded": false,
+  "external_forms_visited": false,
+  "response_html_sha256": "19d682a18e49f437093d1c300d511039970cc01709f87228e6dd44f572170166",
+  "selected_article_html_sha256": "ba908bf79abab9d543f94876b37ed21e126a31ade034e520d3240c9906f99969",
+  "selected_substantive_body_html_sha256": "633fe817454078198034674b2bdd321481e7ecd7da01bf0648bd4bb02574cd5b",
+  "body_and_transcription_distinction": "source.txt contains selected webpage body first; any image transcription appears under a separate marked image-transcription heading with image URL and read boundary.",
+  "image_sources": [],
+  "notice_images_downloaded": false,
+  "historical_annotation_info": "annotation_info.json is the prior historical review snapshot, including its then-current contact redaction notes; current scope is source_metadata.json, annotation.v2.json and notice_details.json.",
+  "contact_anomaly": {
+    "visible_email": "sample2xxxxx@example.org",
+    "html_mailto_target": "mailto:sample1xxxxxx@example.org",
+    "resolution": "unresolved; preserve visible text in contact.email, record both; human confirmation pending"
+  }
+}

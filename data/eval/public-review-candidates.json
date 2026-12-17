@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "human_gold": false,
+  "candidates": [
+    {
+      "id": "001_SYSU_1697-1",
+      "source_file": "data/samples/001_SYSU_1697/source.txt",
+      "source_sha256": "3e03dd9e89fdc67be230964e34e68d784a115b141c967b34acef8fc9171d38a4",
+      "excerpt": "中山大学遥感科学与技术学院 “2026年全国优秀大学生夏令营”报名通知",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "001_SYSU_1697-2",
+      "source_file": "data/samples/001_SYSU_1697/source.txt",
+      "source_sha256": "3e03dd9e89fdc67be230964e34e68d784a115b141c967b34acef8fc9171d38a4",
+      "excerpt": "中山大学遥感科学与技术学院 “2026年全国优秀大学生夏令营”报名通知",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "001_SYSU_1697-3",
+      "source_file": "data/samples/001_SYSU_1697/source.txt",
+      "source_sha256": "3e03dd9e89fdc67be230964e34e68d784a115b141c967b34acef8fc9171d38a4",
+      "excerpt": "中山大学遥感科学与技术学院“2026全国优秀大学生夏令营”将于2026年7月11-13日在中山大学珠海校区举办，旨在促进遥感科学与技术、测绘科学与技术、地理学、海洋科学、海洋工程、生态学、大气科学、人工智能、计算机科学与技术等学科优秀大学生之间的交流，帮助青年学子了解当前学科发展前沿热点问题和遥感学院的科研教学情况，帮助青年学子更好选择未来的研究方向，即日起开放夏令营报名",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "001_SYSU_1697-4",
+      "source_file": "data/samples/001_SYSU_1697/source.txt",
+      "source_sha256": "3e03dd9e89fdc67be230964e34e68d784a115b141c967b34acef8fc9171d38a4",
+      "excerpt": "5、学院根据报名学生的专业背景、学业成绩、推荐信等材料进行审核评价，确定不超过60名的学员资格，邀请前往中山大学珠海校区参营",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "001_SYSU_1697-5",
+      "source_file": "data/samples/001_SYSU_1697/source.txt",
+      "source_sha256": "3e03dd9e89fdc67be230964e34e68d784a115b141c967b34acef8fc9171d38a4",
+      "excerpt": "2、申请人签名的《材料真实性证明》（附件2，须本人签名）",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "002_SYSU_DRAWING_136-1",
+      "source_file": "data/samples/002_SYSU_DRAWING_136/source.txt",
+      "source_sha256": "67e5982f4963d42439fbca39aae5a8c6b8330aa383d0439abc22a723831753d0",
+      "excerpt": "[范围说明：以下为官方公开通知的必要正文，已替换报名联系信息",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "002_SYSU_DRAWING_136-2",
+      "source_file": "data/samples/002_SYSU_DRAWING_136/source.txt",
+      "source_sha256": "67e5982f4963d42439fbca39aae5a8c6b8330aa383d0439abc22a723831753d0",
+      "excerpt": "1.报名截止时间：10月26号下午五点",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "002_SYSU_DRAWING_136-3",
+      "source_file": "data/samples/002_SYSU_DRAWING_136/source.txt",
+      "source_sha256": "67e5982f4963d42439fbca39aae5a8c6b8330aa383d0439abc22a723831753d0",
+      "excerpt": "2.作品创作与提交阶段：即日至2025年11月7日 上午9:00（未报名者仍可通过作品提交参加本次比赛，但无书籍赠与）",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "002_SYSU_DRAWING_136-4",
+      "source_file": "data/samples/002_SYSU_DRAWING_136/source.txt",
+      "source_sha256": "67e5982f4963d42439fbca39aae5a8c6b8330aa383d0439abc22a723831753d0",
+      "excerpt": "二维组和三维组报名的前三十只队伍（共六十只队伍）享有主办方赠予的学习书籍",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "002_SYSU_DRAWING_136-5",
+      "source_file": "data/samples/002_SYSU_DRAWING_136/source.txt",
+      "source_sha256": "67e5982f4963d42439fbca39aae5a8c6b8330aa383d0439abc22a723831753d0",
+      "excerpt": "3.作品提交：最终提交一份完整的PDF格式工程图纸，同时需要提交作品源文件（.dwg格式，需另存为AutoCAD 2022或以下版本）",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217-1",
+      "source_file": "data/samples/003_SYSU_VOLUNTEER_3217/source.txt",
+      "source_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+      "excerpt": "[范围说明：非报名联系人的网页发布人署名已省略",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217-2",
+      "source_file": "data/samples/003_SYSU_VOLUNTEER_3217/source.txt",
+      "source_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+      "excerpt": "[范围说明：以下为官方公开通知的完整必要正文，已替换报名联系信息",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217-3",
+      "source_file": "data/samples/003_SYSU_VOLUNTEER_3217/source.txt",
+      "source_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+      "excerpt": "工作地点：东校园化学材料综合楼",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217-4",
+      "source_file": "data/samples/003_SYSU_VOLUNTEER_3217/source.txt",
+      "source_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+      "excerpt": "符合条件者，请填写以下问卷报名，并扫问卷最后的二维码进入工作群，方便联系",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217-5",
+      "source_file": "data/samples/003_SYSU_VOLUNTEER_3217/source.txt",
+      "source_sha256": "7f8dd1893a65b94d3a3d77d2ce27740f7652468503797ecdabc8b6b15e5baf40",
+      "excerpt": "报名链接：https://example.org/xxxxxxxxxxxxxxx",
+      "annotation_status": "pending_human_review",
+      "fields": {
+        "date_role": null,
+        "deadline": null,
+        "eligibility": null,
+        "materials": null
+      },
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  ],
+  "note": "候选来自现有公开参考通知；字段尚未由人工核验，不计入真实抽取准确率。"
+}

@@ -1,0 +1,52 @@
+{
+  "candidate_id": "C03",
+  "review_basis": "Official public article text read by AI agent; evidence checked against privacy-screened saved source; human review remains pending.",
+  "field_uncertainties": [
+    "registration date lacks year",
+    "creation start 即日 not normalized",
+    "event_period not flattened across judging and winner-publication phases",
+    "costs/location/aggregate capacity/workload unknown",
+    "contacts deliberately redacted",
+    "group-dependent mandatory material flags require reviewer attention"
+  ],
+  "timeline_notes": [
+    {
+      "phase": "registration",
+      "raw_text": "10月26号下午五点",
+      "normalized_date": null
+    },
+    {
+      "phase": "works_submission",
+      "raw_text": "即日至2025年11月7日 上午9:00",
+      "date": "2025-11-07",
+      "timezone_basis": "context_inferred"
+    },
+    {
+      "phase": "judging",
+      "raw_text": "3.作品评审阶段：2025年11月7日 - 2025年11月11日"
+    },
+    {
+      "phase": "winner_publication",
+      "raw_text": "4.获奖名单公示：2025年11月17日 - 2025年11月21日",
+      "is_admission_announcement": false
+    }
+  ],
+  "submission_rules_not_mappable_to_pdf_application_fields": {
+    "archive_filename_template": "【二维组/三维组】-学院-姓名-学号-作品名称.zip",
+    "works_submission_url": "https://example.org/xxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "reviewer_focus": [
+    "missing-year registration exception",
+    "all group-specific material formats and version limits",
+    "originality/AI prohibition and rights statements retained as source data",
+    "no overall capacity inferred from gift count",
+    "three prohibited-action clauses retain explicit prohibition interpretation and separate surrounding 严禁 source-context evidence"
+  ],
+  "sample_id": "002_SYSU_DRAWING_136",
+  "reference_type": "ai_assisted_reference",
+  "human_review_status": "pending",
+  "model_tested": false,
+  "schema": "contracts/opportunity-extraction.schema.json",
+  "source_file": "source.txt",
+  "annotation_file": "annotation.v2.json"
+}

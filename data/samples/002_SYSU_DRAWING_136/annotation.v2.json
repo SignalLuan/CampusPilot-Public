@@ -1,0 +1,307 @@
+{
+  "title": "赛事通知|“中山大学第二届计算机绘图技能大赛”等你来参加!",
+  "publisher": "中山大学先进制造学院",
+  "category_label": "竞赛",
+  "published_date": "2025-10-21",
+  "published_at": null,
+  "location": null,
+  "capacity": {
+    "maximum": null,
+    "guaranteed_places": null,
+    "evidence": []
+  },
+  "deadlines": [
+    {
+      "kind": "application_registration",
+      "raw_text": "10月26号下午五点",
+      "date": null,
+      "normalized_at": null,
+      "timezone": null,
+      "timezone_basis": "unknown",
+      "applies_to": "报名登记；未报名者仍可提交作品参赛，但无书籍赠与",
+      "evidence": [
+        {
+          "excerpt": "1.报名截止时间：10月26号下午五点"
+        },
+        {
+          "excerpt": "2.作品创作与提交阶段：即日至2025年11月7日 上午9:00（未报名者仍可通过作品提交参加本次比赛，但无书籍赠与）"
+        }
+      ]
+    },
+    {
+      "kind": "application_materials_submission",
+      "raw_text": "即日至2025年11月7日 上午9:00",
+      "date": "2025-11-07",
+      "normalized_at": "2025-11-07T09:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "timezone_basis": "context_inferred",
+      "applies_to": "作品提交，包括未报名但提交作品的参赛者",
+      "evidence": [
+        {
+          "excerpt": "2.作品创作与提交阶段：即日至2025年11月7日 上午9:00（未报名者仍可通过作品提交参加本次比赛，但无书籍赠与）"
+        }
+      ]
+    }
+  ],
+  "event_period": {
+    "start_date": null,
+    "end_date": null,
+    "start_at": null,
+    "end_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": []
+  },
+  "admission_announcement": {
+    "raw_text": null,
+    "normalized_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": []
+  },
+  "eligibility": [
+    {
+      "source_number": null,
+      "field": "student_status_and_team",
+      "raw_requirement": "（二）参赛对象：中山大学全校在读本科生及研究生，不限专业，均可个人或组队（团队人数不超过3人）参赛。",
+      "interpretation": "全校在读本科生及研究生；不限专业；个人或不超过3人的团队均可。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "（二）参赛对象：中山大学全校在读本科生及研究生，不限专业，均可个人或组队（团队人数不超过3人）参赛。"
+        }
+      ]
+    },
+    {
+      "source_number": null,
+      "field": "registration_exception",
+      "raw_requirement": "未报名者仍可通过作品提交参加本次比赛，但无书籍赠与",
+      "interpretation": "未完成报名登记不是禁止提交作品参赛的条件；赠书资格另受限制。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "未报名者仍可通过作品提交参加本次比赛，但无书籍赠与"
+        }
+      ]
+    },
+    {
+      "source_number": 2,
+      "field": "originality",
+      "raw_requirement": "原创性声明：所有参赛作品必须为原创，严禁使用AI工具直接生成图形，或从网络下载、抄袭他人模型。一经发现，立即取消比赛资格，并予以通报。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "原创性声明：所有参赛作品必须为原创，严禁使用AI工具直接生成图形，或从网络下载、抄袭他人模型。一经发现，立即取消比赛资格，并予以通报。"
+        }
+      ]
+    },
+    {
+      "source_number": 3,
+      "field": "sensitive_data_and_advisor_consultation",
+      "raw_requirement": "数据脱敏化声明：涉及商业秘密、个人隐私、敏感数据或课题组的内容需和导师商量确定，相关数据需做脱敏化处理。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "数据脱敏化声明：涉及商业秘密、个人隐私、敏感数据或课题组的内容需和导师商量确定，相关数据需做脱敏化处理。"
+        }
+      ]
+    },
+    {
+      "source_number": 4,
+      "field": "organizer_rights_statement",
+      "raw_requirement": "知识产权声明：参赛作品的署名权归作者所有；大赛主办方对参赛作品拥有但不限于复制、发行、展览、信息网络传播、改编、汇编、出版等权利。",
+      "interpretation": "仅忠实记录通知中的权利声明，不作许可或法律结论。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "知识产权声明：参赛作品的署名权归作者所有；大赛主办方对参赛作品拥有但不限于复制、发行、展览、信息网络传播、改编、汇编、出版等权利。"
+        }
+      ]
+    },
+    {
+      "source_number": 1,
+      "field": "ai_generated_core_graphics_prohibition",
+      "raw_requirement": "使用AI工具（如deepseek, ChatGPT等）直接生成或辅助生成核心图形与模型。",
+      "interpretation": "该条处于严禁任何形式作弊的列举之下，表示禁止使用AI工具直接生成或辅助生成核心图形与模型，不是要求申请人使用AI。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "使用AI工具（如deepseek, ChatGPT等）直接生成或辅助生成核心图形与模型。"
+        },
+        {
+          "excerpt": "参赛作品必须保证原创性，严禁任何形式的作弊行为，包括但不限于："
+        }
+      ]
+    },
+    {
+      "source_number": 2,
+      "field": "download_purchase_and_plagiarism_prohibition",
+      "raw_requirement": "从互联网、模型库等渠道直接下载、购买或抄袭他人作品。",
+      "interpretation": "该条处于严禁任何形式作弊的列举之下，表示禁止从互联网、模型库等渠道直接下载、购买或抄袭他人作品，不是要求申请人取得外部作品。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "从互联网、模型库等渠道直接下载、购买或抄袭他人作品。"
+        },
+        {
+          "excerpt": "参赛作品必须保证原创性，严禁任何形式的作弊行为，包括但不限于："
+        }
+      ]
+    },
+    {
+      "source_number": 3,
+      "field": "proxy_participation_and_penalties",
+      "raw_requirement": "由他人代做或替他人参赛。对于违反上述规定的参赛者，一经查实，大赛组委会有权立即取消其参赛资格、所获奖项，并通报其所在学院。",
+      "interpretation": "该条处于严禁任何形式作弊的列举之下，表示禁止由他人代做或替他人参赛；一经查实可取消参赛资格及奖项并通报所在学院。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "由他人代做或替他人参赛。对于违反上述规定的参赛者，一经查实，大赛组委会有权立即取消其参赛资格、所获奖项，并通报其所在学院。"
+        },
+        {
+          "excerpt": "参赛作品必须保证原创性，严禁任何形式的作弊行为，包括但不限于："
+        }
+      ]
+    }
+  ],
+  "required_materials": [
+    {
+      "name": "二维组工程图纸及源文件",
+      "raw_requirement": "3.作品提交：最终提交一份完整的PDF格式工程图纸，同时需要提交作品源文件（.dwg格式，需另存为AutoCAD 2022或以下版本）。\n图纸内容应尽可能详细地标注尺寸、公差、形位公差、表面粗糙度、材料、热处理等关键技术参数，符合国家制图标准。",
+      "count": null,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": false,
+      "note": "仅二维组适用；PDF工程图纸与.dwg源文件均需提交，DWG需另存为AutoCAD 2022或以下版本；指定软件为AutoCAD。该组内为必需，非全体参赛者通用要求。",
+      "evidence": [
+        {
+          "excerpt": "3.作品提交：最终提交一份完整的PDF格式工程图纸，同时需要提交作品源文件（.dwg格式，需另存为AutoCAD 2022或以下版本）。\n图纸内容应尽可能详细地标注尺寸、公差、形位公差、表面粗糙度、材料、热处理等关键技术参数，符合国家制图标准。"
+        },
+        {
+          "excerpt": "2.指定软件： AutoCAD"
+        }
+      ]
+    },
+    {
+      "name": "二维组作品设计说明",
+      "raw_requirement": "需附上一份约500字的《作品设计说明》（Word或PDF格式），内容包括该零部件的基本功能、设计思路、关键参数（如粗糙度）的选择依据及应用场景等。",
+      "count": 1,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": false,
+      "note": "仅二维组适用；约500字，Word或PDF。该组内为必需，非全体参赛者通用要求。",
+      "evidence": [
+        {
+          "excerpt": "需附上一份约500字的《作品设计说明》（Word或PDF格式），内容包括该零部件的基本功能、设计思路、关键参数（如粗糙度）的选择依据及应用场景等。"
+        }
+      ]
+    },
+    {
+      "name": "三维组模型及条件性装配文件",
+      "raw_requirement": "3.作品提交：最终提交三维模型文件，格式为 .step 和 .prt（源文件），二者均需要。若为装配体，则需额外提交 .SLDASM 格式的装配文件。",
+      "count": null,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": false,
+      "note": "仅三维组适用；.step和.prt二者均需；仅装配体另需.SLDASM；指定SolidWorks（2022版及以下）。忠实保留.prt原始扩展名，未擅自改成其他格式。",
+      "evidence": [
+        {
+          "excerpt": "3.作品提交：最终提交三维模型文件，格式为 .step 和 .prt（源文件），二者均需要。若为装配体，则需额外提交 .SLDASM 格式的装配文件。"
+        },
+        {
+          "excerpt": "2.指定软件： SolidWorks（2022版及以下）"
+        }
+      ]
+    },
+    {
+      "name": "三维组作品设计说明",
+      "raw_requirement": "需附上一份约500字的《作品设计说明》（Word或PDF格式），内容包括该零部件或装配体的基本功能、结构特点、创新点及应用场景等。",
+      "count": 1,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": false,
+      "note": "仅三维组适用；约500字，Word或PDF。该组内为必需，非全体参赛者通用要求。",
+      "evidence": [
+        {
+          "excerpt": "需附上一份约500字的《作品设计说明》（Word或PDF格式），内容包括该零部件或装配体的基本功能、结构特点、创新点及应用场景等。"
+        }
+      ]
+    },
+    {
+      "name": "参赛作品压缩包",
+      "raw_requirement": "1.所有参赛作品（图纸/模型文件 + 设计说明）需整理至一个压缩包中。压缩包命名格式为：【二维组/三维组】-学院-姓名-学号-作品名称.zip。",
+      "count": 1,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": true,
+      "note": "图纸或模型文件及设计说明整理成一个zip压缩包；命名模板仅含占位字段，不含真实个人信息。",
+      "evidence": [
+        {
+          "excerpt": "1.所有参赛作品（图纸/模型文件 + 设计说明）需整理至一个压缩包中。压缩包命名格式为：【二维组/三维组】-学院-姓名-学号-作品名称.zip。"
+        }
+      ]
+    }
+  ],
+  "other_listed_materials": [],
+  "application": {
+    "questionnaire_url": "https://example.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "questionnaire_specific_deadline": null,
+    "email": "sample0xxxxxx@example.org",
+    "application_form_pdf": null,
+    "evidence_bundle_pdf": null,
+    "evidence_bundle_max_size_raw": null,
+    "evidence_bundle_max_bytes": null,
+    "application_form_filename_template": null,
+    "evidence_bundle_filename_template": null,
+    "email_subject_template": "【二维组/三维组】-学院-姓名-学号-作品名称",
+    "evidence": [
+      {
+        "excerpt": "1.作品报名链接：【腾讯文档】第二届计算机绘图技能大赛报名表https://example.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "excerpt": "2.作品提交： 请于作品提交截止日期前，将符合要求的参赛作品压缩包发送至大赛专用收件箱中。https://example.org/xxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "excerpt": "如出现收件箱爆满无法提交等问题，可将文件提交至负责人邮箱：sample0xxxxxx@example.org邮件主题命名格式与压缩包相同：【二维组/三维组】-学院-姓名-学号-作品名称"
+      }
+    ]
+  },
+  "costs": {
+    "provided": null,
+    "self_paid": null,
+    "application_fee": null,
+    "evidence": []
+  },
+  "contact": {
+    "name": "示例",
+    "phone": "00000000000",
+    "email": "sample0xxxxxx@example.org",
+    "evidence": [
+      {
+        "excerpt": "五、联系方式各参赛者若有疑问，请及时与我们联系。负责人：示例电话： 00000000000邮箱：sample0xxxxxx@example.org微信号：0000000000"
+      }
+    ]
+  },
+  "workload_estimate_hours": null,
+  "review_notes": [
+    "这是AI辅助建立并逐项对照公开原文的参考标注，仍待真实人工复核；不是模型抽取测试输出，没有调用评测模型API。",
+    "报名截止原句仅为10月26号下午五点，未写年份；不由发布日期补齐年份或生成确定日期/时间戳。",
+    "作品提交截止明确为2025年11月7日 上午9:00；Asia/Shanghai及+08:00仅按中国本地公告语境推断，原文未明写时区。",
+    "即日的创作起点未转成确定日期。作品评审与获奖公示分别保留为阶段；18字段V2不合并这些节点，notice_details.json展示各阶段。海报另写10月20日起至11月7日且未写年份，与正文即日分别记录，不更改任一来源。",
+    "团队人数不超过3人是组队限制；二维和三维组各前30支报名队伍的赠书安排（共60支）不是比赛总人数上限或保录名额。",
+    "二维组与三维组是不同提交路径；组别材料mandatory_for_all_applicants=false表示不对另一组普遍适用，不表示该组可省交。",
+    "三维文件扩展名按原文保留.step和.prt，装配体条件另需.SLDASM；没有通过附件、软件常识或其他来源修正通知。",
+    "报名表和作品专用收件箱链接来自官方正文，未访问表单、收件箱或二维码；notice_details.json直接展示实际作品提交URL。收件箱爆满时按原文可使用负责人邮箱，不扩大为无条件通用报名渠道。",
+    "本轮用户已授权保留官方通知公开报名联系人姓名、电话、邮箱及微信号。contact与备用投递application.email已恢复；微信号在补充详情中展示。示例压缩包中的示例姓名和学号仍省略，未接触参赛者个人材料。",
+    "原文禁止AI直接生成图形或直接/辅助生成核心图形与模型，并声明原创性、数据脱敏及主办方对作品的复制发行展示等权利；本标注只记录通知规则，不推断参赛许可或作法律判断。",
+    "奖项表和大赛海报已下载并实际查看，文字转录与原始网页正文分列，记录图片URL、读取时间和SHA256。报名及收件箱二维码未下载或解码；未访问外部表单。正文及已读图片未提供费用、举办地点、赛事总容量和统一工时；不把赠书队数当赛事容量。",
+    "2025年历史公告；不据此声称当前可报名、延期、实际举办或任何个人符合资格。"
+  ]
+}

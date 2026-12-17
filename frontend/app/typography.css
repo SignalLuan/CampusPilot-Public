@@ -1,0 +1,60 @@
+/* Shared semantic type scale. This final stylesheet intentionally owns font sizes
+   across legacy page styles; symbols, branding and metric figures keep their scale. */
+:root{
+  --type-page:32px;
+  --type-section:24px;
+  --type-card:20px;
+  --type-body:18px;
+  --type-control:16px;
+  --type-meta:15px;
+}
+.app-shell .page-shell{font-size:var(--type-body);line-height:1.8}
+.app-shell .page-shell h1{font-size:var(--type-page)!important;line-height:1.5!important;letter-spacing:-.025em}
+.app-shell .page-shell h2{font-size:var(--type-section)!important;line-height:1.6!important}
+.app-shell .page-shell h3{font-size:var(--type-card)!important;line-height:1.65!important}
+.app-shell .page-shell h4{font-size:var(--type-body)!important;line-height:1.7!important}
+.app-shell .page-shell :is(p,li,dd,dt,blockquote,label,legend,summary){font-size:var(--type-body)!important;line-height:1.8}
+.app-shell .page-shell :is(input,textarea,select){font-size:var(--type-body)!important;line-height:1.65}
+.app-shell .page-shell :is(input,textarea)::placeholder{font-size:var(--type-control)!important}
+.app-shell .page-shell :is(button,.button){font-size:var(--type-control)!important;line-height:1.6}
+.app-shell .page-shell :is(h1,h2,h3,h4,p,li,dd,dt,label,summary)>a{font-size:inherit!important}
+.app-shell .page-shell :is(.secondary-text,.eyebrow,small,.status-badge,.category-label,.student-category,.kind-tag,.tone-tag,.card-publisher,.card-source,.card-facts dt,.source-summary,.import-history-date,.import-history-source,.following-source-kind,.following-source-note,.following-status,.following-form label>span,.direction-field p,.direction-avoid p,.direction-number,.direction-section-title>span,.direction-form-actions>span,.dashboard-footnote,.dashboard-panel-bottom,.dashboard-panel-header>span,.dashboard-metric p,.dashboard-metric small,.dashboard-tags span,.assistant-footnote,.assistant-footnote summary,.assistant-footnote span,.assistant-image-hint,.assistant-answer-label,.assistant-feedback,.action-caption,.action-list-caption,.action-tile-symbol+small,.account-field-hint,.account-field-hint span,.account-avatar-editor p,.account-login-name small,.account-profile-card footer,.import-form>.secondary-text){font-size:var(--type-meta)!important;line-height:1.75}
+.app-shell .assistant-page :is(.assistant-history h2,.assistant-history-empty){font-size:var(--type-meta)!important;line-height:1.6!important}
+.app-shell .assistant-chat-heading h1{font-size:var(--type-card)!important}
+.app-shell .assistant-page :is(.assistant-answer,.assistant-user-message,.chat-text){font-size:var(--type-body)!important;line-height:1.85}
+.app-shell .assistant-page :is(.assistant-history-open,.assistant-history-actions,.assistant-tool-button,.assistant-history-menu button){font-size:var(--type-control)!important}
+.app-shell :is(.app-nav-copy,.app-account,.account-nav,.app-breadcrumb){font-size:var(--type-control)}
+.app-shell :is(.app-nav-caption,.app-brand-copy small,.app-sidebar-note p,.app-footer,.app-footer p){font-size:var(--type-meta)!important;line-height:1.75}
+.app-shell .account-nav button.text-link{font:inherit;font-size:var(--type-control);min-height:40px;border:0;background:transparent;padding:6px 8px;cursor:pointer;color:var(--teal);white-space:nowrap}
+.app-shell .page-shell :is(.text-link,.import-history-title,.following-source strong){font-size:var(--type-control)}
+.app-shell .page-shell :is(.dashboard-heading p,.following-heading p,.actions-heading p,.direction-hero>div>p,.hero-copy>p,.updates-intro p,.page-intro p,.import-page-heading>p){font-size:var(--type-body)!important}
+.app-shell .page-shell .confirm-dialog h2{font-size:var(--type-section)!important}
+.app-shell .page-shell .confirm-dialog p{font-size:var(--type-control)!important}
+.app-shell .page-shell .account-field-label{font-size:var(--type-control)!important}
+.app-shell .page-shell .assistant-history-menu summary{font-size:var(--type-control)!important}
+.app-shell .page-shell .action-task-note summary{font-size:var(--type-control)!important}
+.app-shell .page-shell :is(.direction-rating,.direction-scoring-guide,.direction-weight-actions span,.direction-rating-summary span,.direction-rating-top,.direction-rating-policy,.direction-radar-legend,.direction-initial-marker,.action-tabs span,.account-login-name,.account-login-name span,.account-login-name strong,.import-history-pagination,.result-count,.source-verification strong){font-size:var(--type-meta)!important;line-height:1.75}
+.app-shell .page-shell :is(.direction-radar text,.direction-radar-waiting text){font-size:var(--type-meta)!important}
+.app-shell .page-shell :is(table,th,td,figcaption,time,.action-draft-row>span){font-size:var(--type-meta)!important;line-height:1.75}
+.app-shell .page-shell .assistant-material-chip>a{font-size:var(--type-control)!important}
+@media(max-width:800px){
+  :root{--type-page:28px}
+  .app-shell .page-shell :is(.following-sections,.action-tabs,.dashboard-filters){flex-wrap:wrap}
+  .app-shell .page-shell .import-input-row{display:flex;flex-wrap:wrap;gap:12px}
+  .app-shell .page-shell .import-input-row input{flex:1 1 240px;min-width:0}
+  .app-shell .page-shell .import-input-row .button{flex:1 1 240px;white-space:normal}
+  .app-shell .page-shell .actions-heading{flex-wrap:wrap}
+  .app-shell .app-breadcrumb{font-size:var(--type-meta)}
+}
+
+/* Announcement titles lead the reading hierarchy in history and opportunity cards. */
+.app-shell .page-shell :is(.import-history-title,.student-article h3,.discovery-card h3,.opportunity-card h3,.direction-opportunity h3){
+  font-size:24px!important;
+  font-weight:700;
+  line-height:1.6!important;
+  color:var(--ink);
+  overflow-wrap:anywhere;
+}
+@media(max-width:800px){
+  .app-shell .page-shell :is(.import-history-title,.student-article h3,.discovery-card h3,.opportunity-card h3,.direction-opportunity h3){font-size:22px!important}
+}

@@ -1,0 +1,23 @@
+/* Desktop refinement: source coverage styles remain in globals.css. */
+.opportunity-card{cursor:pointer}
+.card-entry-link::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.opportunity-card:has(.card-entry-link:focus-visible){outline:3px solid var(--teal);outline-offset:4px}
+.favorite-button,.favorite-error{position:relative;z-index:2}
+.detail-toolbar{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding-top:26px}
+.detail-toolbar .breadcrumb{padding-top:0}
+.back-to-list{gap:8px;min-height:44px}
+.card-actions{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.card-original-link{position:relative;z-index:2;font-size:.875rem;padding:8px 0}
+.detail-toolbar>.source-button{margin-left:auto;width:auto}
+.error-page>.back-to-list{margin-bottom:24px}
+:root{--canvas:#f4f7f8;--line:#dce5e8;--radius:12px}
+body{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",Arial,sans-serif}
+.header-inner,.page-shell,.site-footer{max-width:1376px;width:calc(100% - 96px)}
+.site-header{border-top:4px solid var(--teal)}
+.header-inner{min-height:84px}.primary-nav{display:flex;gap:8px;margin-right:auto;margin-left:38px}.primary-nav a{padding:10px 18px;border-radius:7px;font-size:.9375rem;color:#42596a;font-weight:600}.primary-nav a:hover{background:#edf4f2;color:var(--teal)}
+.hero{padding:38px 0 32px;gap:36px;grid-template-columns:minmax(0,1fr) 260px}.hero h1{font-size:2.25rem;margin:8px 0 12px;line-height:1.4}.hero h1 br,.hero-copy .desktop-break{display:none}.hero-copy>p{font-size:.9375rem;max-width:720px}.hero-note{padding:6px 0 6px 24px}.hero-note p{font-size:1.0625rem}.hero-note p br{display:none}.note-rule{margin-bottom:10px}.hero-note>span:last-child{margin-top:8px}.hero .eyebrow{letter-spacing:.04em}
+.filter-panel{padding:22px 26px;box-shadow:none;border-radius:10px;background:#fff}.workspace-grid{grid-template-columns:minmax(0,1fr) 260px;gap:28px;margin-top:30px}.results-heading{min-height:62px}.opportunity-list{gap:18px}.opportunity-card{padding:26px 30px 20px;border-radius:10px;border-left:3px solid #c5dbd5;box-shadow:0 2px 5px #172a4003}.opportunity-card:hover{border-left-color:var(--teal);box-shadow:0 5px 20px #172a4007}.opportunity-card h3{font-size:1.375rem;max-width:92%;line-height:1.55}.card-facts{padding-top:18px}.card-facts dt{font-size:.875rem}.card-facts dd{font-size:.9375rem}.card-source{font-size:.8125rem}.reading-guide{background:#eaf1f1;border:0;border-radius:8px}.reading-guide h2{font-size:1.25rem}.reading-guide .eyebrow{letter-spacing:0}.detail-title{max-width:1100px}.detail-title h1{font-size:2rem}.detail-grid{grid-template-columns:minmax(0,1fr) 280px}.detail-section{box-shadow:none;border-radius:10px}.detail-section-heading h2{padding-left:12px;border-left:3px solid var(--teal)}
+.favorite-control{margin-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.favorite-button{display:inline-flex;gap:7px;align-items:center;border:1px solid #c7d5d9;border-radius:6px;padding:5px 12px;background:white;font-size:.875rem;min-height:36px}.favorite-button span{font-size:1.2rem;line-height:1}.favorite-button:hover{border-color:var(--teal);color:var(--teal)}.favorite-button.is-saved{background:#eaf5f0;color:#116c65;border-color:#c4ded3}.favorite-button:disabled{opacity:.5;cursor:wait}.favorite-error{color:#9a381e;font-size:.875rem}.saved-page{padding-top:38px;padding-bottom:80px;min-height:70vh;max-width:1100px}.page-intro{padding-bottom:30px}.page-intro h1{font-size:2rem;margin:10px 0}.page-intro p{color:var(--muted)}.saved-summary{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid var(--line);margin-bottom:16px}.saved-summary span{color:var(--muted);font-size:.875rem}
+@media(min-width:1700px){.header-inner,.page-shell,.site-footer{width:calc(100% - 160px)}.saved-page{max-width:1100px}}
+@media(max-width:900px){.header-inner,.page-shell,.site-footer{width:calc(100% - 40px)}.primary-nav{margin-left:12px}.preview-tag{display:none}.workspace-grid,.detail-grid{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr)}.hero-note{display:none}.saved-summary{flex-direction:column;gap:6px}}
+@media(max-width:560px){.header-inner{flex-wrap:wrap;gap:8px;padding:14px 0}.primary-nav{margin:0}.primary-nav a{padding:7px 12px}.hero{padding:28px 0}.hero h1{font-size:1.875rem}.opportunity-card{padding:20px}.opportunity-card h3{font-size:1.1875rem}.card-facts dd{font-size:.875rem}}

@@ -1,0 +1,10 @@
+{
+  "source_url": "https://sges.sysu.edu.cn/article/1697",
+  "fetched_at": "2026-11-25T21:53:01.9511695+08:00",
+  "http_status": 200,
+  "raw_sha256": "eb63f51b62cb78b93ff157fd575147e7b048df91323090477d121c68adfa2284",
+  "extraction_method": "HTML article text; embedded images and attachment bodies not extracted",
+  "annotation_status": "manual_reference_checked_against_saved_html_text",
+  "verified_evidence_snippets": 18,
+  "deepseek_called": false
+}

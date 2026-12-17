@@ -1,0 +1,717 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "publisher",
+    "category_label",
+    "published_date",
+    "published_at",
+    "location",
+    "capacity",
+    "deadlines",
+    "event_period",
+    "admission_announcement",
+    "eligibility",
+    "required_materials",
+    "other_listed_materials",
+    "application",
+    "costs",
+    "contact",
+    "workload_estimate_hours",
+    "review_notes"
+  ],
+  "properties": {
+    "title": {
+      "minLength": 1,
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 16000
+    },
+    "publisher": {
+      "minLength": 1,
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 16000
+    },
+    "category_label": {
+      "enum": [
+        "竞赛",
+        "科研招募",
+        "校园活动",
+        "学术夏令营",
+        "学术营",
+        "unknown"
+      ],
+      "type": "string"
+    },
+    "published_date": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "published_at": {
+      "format": "date-time",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "location": {
+      "minLength": 1,
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 16000
+    },
+    "capacity": {
+      "$ref": "#/definitions/capacity"
+    },
+    "deadlines": {
+      "items": {
+        "$ref": "#/definitions/deadline"
+      },
+      "type": "array",
+      "maxItems": 100
+    },
+    "event_period": {
+      "$ref": "#/definitions/event_period"
+    },
+    "admission_announcement": {
+      "$ref": "#/definitions/admission_announcement"
+    },
+    "eligibility": {
+      "items": {
+        "$ref": "#/definitions/eligibility"
+      },
+      "type": "array",
+      "maxItems": 100
+    },
+    "required_materials": {
+      "items": {
+        "$ref": "#/definitions/material"
+      },
+      "type": "array",
+      "maxItems": 100
+    },
+    "other_listed_materials": {
+      "items": {
+        "$ref": "#/definitions/material"
+      },
+      "type": "array",
+      "maxItems": 100
+    },
+    "application": {
+      "$ref": "#/definitions/application"
+    },
+    "costs": {
+      "$ref": "#/definitions/costs"
+    },
+    "contact": {
+      "$ref": "#/definitions/contact"
+    },
+    "workload_estimate_hours": {
+      "minimum": 0,
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "review_notes": {
+      "items": {
+        "minLength": 1,
+        "type": "string",
+        "maxLength": 16000
+      },
+      "type": "array",
+      "maxItems": 100
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CampusPilot bounded opportunity extraction v2",
+  "description": "Offline extraction contract, not a product database schema. All object fields are required; unknown scalar values use null and unknown arrays use [].",
+  "definitions": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "excerpt"
+      ],
+      "properties": {
+        "excerpt": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 16000
+        }
+      }
+    },
+    "capacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "maximum",
+        "guaranteed_places",
+        "evidence"
+      ],
+      "properties": {
+        "maximum": {
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "guaranteed_places": {
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "deadline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "raw_text",
+        "date",
+        "normalized_at",
+        "timezone",
+        "timezone_basis",
+        "applies_to",
+        "evidence"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "application_materials_submission",
+            "application_registration",
+            "admitted_participant_confirmation",
+            "other",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "raw_text": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 16000
+        },
+        "date": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "normalized_at": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "timezone": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "timezone_basis": {
+          "enum": [
+            "source_explicit",
+            "context_inferred",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "applies_to": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "minItems": 1,
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "event_period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_date",
+        "end_date",
+        "start_at",
+        "end_at",
+        "timezone",
+        "timezone_basis",
+        "evidence"
+      ],
+      "properties": {
+        "start_date": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "end_date": {
+          "format": "date",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "start_at": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "end_at": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "timezone": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "timezone_basis": {
+          "enum": [
+            "source_explicit",
+            "context_inferred",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "admission_announcement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_text",
+        "normalized_at",
+        "timezone",
+        "timezone_basis",
+        "evidence"
+      ],
+      "properties": {
+        "raw_text": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "normalized_at": {
+          "format": "date-time",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "timezone": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "timezone_basis": {
+          "enum": [
+            "source_explicit",
+            "context_inferred",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_number",
+        "field",
+        "raw_requirement",
+        "interpretation",
+        "assessment",
+        "evidence"
+      ],
+      "properties": {
+        "source_number": {
+          "minimum": 1,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "field": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 100
+        },
+        "raw_requirement": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 16000
+        },
+        "interpretation": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "assessment": {
+          "enum": [
+            "requires_manual_review",
+            "unknown"
+          ],
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "minItems": 1,
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "raw_requirement",
+        "count",
+        "signature",
+        "certification",
+        "accepted_examples",
+        "mandatory_for_all_applicants",
+        "note",
+        "evidence"
+      ],
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 16000
+        },
+        "raw_requirement": {
+          "minLength": 1,
+          "type": "string",
+          "maxLength": 16000
+        },
+        "count": {
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "signature": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "certification": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "accepted_examples": {
+          "items": {
+            "minLength": 1,
+            "type": "string",
+            "maxLength": 16000
+          },
+          "type": "array",
+          "maxItems": 100
+        },
+        "mandatory_for_all_applicants": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "note": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "minItems": 1,
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "questionnaire_url",
+        "questionnaire_specific_deadline",
+        "email",
+        "application_form_pdf",
+        "evidence_bundle_pdf",
+        "evidence_bundle_max_size_raw",
+        "evidence_bundle_max_bytes",
+        "application_form_filename_template",
+        "evidence_bundle_filename_template",
+        "email_subject_template",
+        "evidence"
+      ],
+      "properties": {
+        "questionnaire_url": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "questionnaire_specific_deadline": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "email": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "application_form_pdf": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence_bundle_pdf": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence_bundle_max_size_raw": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence_bundle_max_bytes": {
+          "minimum": 0,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "application_form_filename_template": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence_bundle_filename_template": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "email_subject_template": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "costs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provided",
+        "self_paid",
+        "application_fee",
+        "evidence"
+      ],
+      "properties": {
+        "provided": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "self_paid": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "application_fee": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "phone",
+        "email",
+        "evidence"
+      ],
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "phone": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "email": {
+          "minLength": 1,
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 16000
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/definitions/evidence"
+          },
+          "type": "array",
+          "maxItems": 64
+        }
+      }
+    }
+  }
+}

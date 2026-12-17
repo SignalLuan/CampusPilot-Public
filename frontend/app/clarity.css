@@ -1,0 +1,111 @@
+/* Plain type and clear roles. Page-specific form geometry belongs to its own CSS. */
+:root,.app-shell{
+  --ink:#202124;
+  --body-ink:#3f3f42;
+  --muted:#626269;
+  --teal:#174b91;
+  --teal-dark:#10396f;
+  --canvas:#f3f3f4;
+  --surface:#fff;
+  --line:#dcdcdf;
+  --soft:#f4f4f5;
+  --type-page:30px;
+}
+body,.app-shell{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--ink);background:var(--canvas)}
+button,input,textarea,select{font-family:inherit}
+.app-shell :is(h1,h2,h3,h4),.welcome-guide h2{
+  color:var(--ink);font-weight:500!important;font-style:normal;letter-spacing:0!important;
+}
+.app-shell .page-shell a[class$="-title"]{font-weight:500;letter-spacing:0}
+.app-shell .page-shell :is(p,dd,li){color:var(--body-ink)}
+.app-shell .page-shell :is(p.secondary-text,p.muted,p.unknown-text,p.dashboard-score-note,p.dashboard-footnote,p.card-publisher,p.card-source){color:var(--muted)}
+.app-shell .page-shell [role="alert"] :is(p,li){color:inherit}
+.app-shell :is(.secondary-text,.muted,.unknown-text,.eyebrow,.card-publisher,.card-source,.card-facts dt,.result-count,.source-summary,.dashboard-footnote,.dashboard-panel-bottom,.dashboard-panel-header>span,.dashboard-score-note,.dashboard-metric p,.dashboard-metric small,.app-nav-caption,.app-brand-copy small,.app-breadcrumb,.app-footer,.app-footer p,.guide-top,.guide-help-note){color:var(--muted)}
+.app-shell .page-shell :is(.hero-copy>p,.dashboard-heading p,.direction-hero>div>p,.page-intro p,.updates-intro p,.account-introduction>p){color:var(--body-ink)}
+.app-shell :is(.app-brand-copy,.app-breadcrumb strong){font-weight:500;letter-spacing:0;color:var(--ink)}
+.app-shell .eyebrow{font-weight:500;letter-spacing:0}
+.app-shell .app-brand-mark{background:var(--teal)}
+.app-shell .app-sidebar nav a{color:#35353a;font-weight:400}
+.app-shell .app-sidebar nav a:hover{background:#ededf0;color:#202124}
+.app-shell .app-sidebar nav a.nav-active{background:#174b91;color:#fff;font-weight:500}
+.app-shell .app-sidebar nav a.nav-active:hover{background:#10396f;color:#fff}
+.app-shell .app-sidebar nav a.nav-active :is(svg,.app-nav-copy){color:#fff}
+.app-shell .app-help-link{color:#35353a;text-decoration:underline;text-underline-offset:4px}
+.app-shell .mobile-primary-nav>a{color:#4d4d53}
+.app-shell .mobile-primary-nav [aria-current=page]{color:#fff;background:#174b91;border-radius:8px;font-weight:500}
+.app-shell .mobile-primary-nav [aria-current=page] :is(svg,span){color:#fff}
+.app-shell .button.button-primary{color:#fff;background:#174b91;border-color:#174b91;font-weight:500}
+.app-shell .button.button-primary:hover{background:#10396f;border-color:#10396f}
+.app-shell .button.button-secondary{color:#35353a;background:#fff;border-color:#a5a5ad;font-weight:500}
+.app-shell .button.button-secondary:hover{background:#f0f0f2}
+.app-shell .button.button-danger{color:#fff;background:#af2935;border-color:#af2935}
+.app-shell :is(a,button).text-link{color:#174b91;text-decoration-color:currentColor;border-bottom:0}
+.app-shell :is(a,button).text-link:hover{color:#10396f;text-decoration-color:currentColor}
+.app-shell :is(.card-detail-link,.back-link){color:#174b91;text-decoration-color:currentColor}
+.app-shell :is(.dashboard-panel,.dashboard-rail-card,.filter-panel,.student-article,.opportunity-card,.detail-section,.collection-sources,.collection-overview,.direction-form,.direction-aside){background:#fff;border-color:var(--line)}
+.app-shell .page-shell :is(.status-open,.tone-ready,.account-inline-success,.assistant-feedback){color:#17633b;background:#eaf6ee;border-color:#9bc9aa}
+.app-shell .page-shell :is(.status-unknown,.tone-pending,.collection-warning,.action-warning){color:#8a490b;background:#fff3e3;border-color:#e2b679}
+.app-shell .page-shell :is(.tone-failed,.account-inline-error,.assistant-error){color:#a32130;background:#fff0f1;border-color:#dea2a9}
+.app-shell .page-shell [role="alert"]{color:#a32130}
+.app-shell .page-shell :is(.tone-reference,.status-expired){color:#55555d;background:#f0f0f2;border-color:#d5d5da}
+.app-shell :is(a,button,input,textarea,select,summary):focus-visible,.welcome-guide :is(a,button):focus-visible{outline:3px solid #174b91;outline-offset:3px}
+.app-shell.entry-shell{background:var(--canvas)}
+.entry-brand>a:first-child{color:var(--ink);font-weight:500;letter-spacing:0}
+.entry-brand>a:last-child{color:#174b91}
+
+/* The guide and durable help use the same eight function explanations. */
+.welcome-guide{width:min(600px,calc(100vw - 32px));padding:24px;border-color:var(--line);border-radius:12px;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+.welcome-guide::backdrop{background:#18181b80;backdrop-filter:none}
+.guide-top{font-size:15px;color:var(--muted)}
+.guide-top button{color:#174b91}
+.guide-page-jumps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:18px 0 22px}
+.guide-page-jumps button{padding:8px 4px;min-height:42px;line-height:1.5;background:#f5f5f6;border:1px solid #dcdcdf;border-radius:6px;color:#45454b;font-size:14px;font-weight:400}
+.guide-page-jumps button[aria-current=step]{background:#174b91;color:#fff;border-color:#174b91}
+.guide-content{min-height:0}
+.guide-text-help{margin:12px 0 18px;color:#3f3f42}
+.guide-text-help>summary{padding:10px 0;cursor:pointer;color:#174b91}
+.help-demo{padding:22px 0;border-bottom:1px solid #dcdcdf;margin-bottom:24px}
+.help-demo>h2{font-size:22px;font-weight:500;margin-bottom:8px}
+.help-demo>p{color:#45454b;font-size:16px;line-height:1.75}
+.guide-content h2{font-size:24px;margin-bottom:8px}
+.guide-content p{color:var(--body-ink);font-size:16px;line-height:1.75}
+.guide-feature-facts{display:grid;gap:12px;margin:18px 0}
+.guide-feature-facts>div{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px}
+.guide-feature-facts dt{color:#252529;font-size:15px;font-weight:500}
+.guide-feature-facts dd{color:var(--body-ink);font-size:16px;line-height:1.75}
+.guide-content .guide-example,.help-page .help-example{padding:12px 14px;background:#f4f4f5;border-radius:7px;color:#4f4f56;margin:16px 0;font-size:15px}
+.guide-feature-link{display:inline-block;color:#174b91;margin-bottom:22px;font-size:16px}
+.guide-actions .button{font-weight:500}
+.guide-actions .button-primary{background:#174b91;color:#fff}
+.guide-actions .button-secondary{border-color:#a5a5ad;color:#35353a}
+.guide-help-note,.guide-help-note a{font-size:14px;color:#626269}
+.guide-help-note a{color:#174b91}
+.help-beginner,.help-index,.help-feature{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:20px}
+.help-beginner p{margin:12px 0}
+.help-beginner .button{margin-top:4px}
+.help-index ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 0;list-style:none}
+.help-index a{display:block;padding:10px 12px;border:1px solid #dcdcdf;border-radius:6px;color:#174b91;text-decoration:underline;text-underline-offset:4px}
+.help-index a:hover{background:#f4f4f5}
+.help-feature{scroll-margin-top:90px}
+.help-feature h2{margin-bottom:8px}
+.help-feature h2 span{color:#626269}
+.help-feature .guide-feature-facts{margin:20px 0}
+.help-feature .guide-feature-facts dt{font-size:16px!important;font-weight:500}
+.help-feature .guide-feature-facts dd{font-size:var(--type-body)!important}
+.help-common summary{color:#252529}
+.help-common details p{color:var(--body-ink)}
+.help-common details a{color:#174b91}
+@media(max-width:800px){
+  :root,.app-shell{--type-page:26px}
+  .welcome-guide{padding:20px}
+  .guide-page-jumps{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:14px 0 18px}
+  .guide-page-jumps button{min-height:36px;padding:5px 4px}
+  .guide-content h2{font-size:22px}
+  .guide-feature-facts>div{grid-template-columns:1fr;gap:3px}
+  .guide-feature-facts{gap:12px}
+  .help-beginner,.help-index,.help-feature{padding:20px 16px}
+  .help-index ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .help-index a{padding:9px}
+  .help-feature .guide-feature-facts{margin:16px 0}
+  .help-page .simple-page-heading{flex-wrap:wrap}
+}

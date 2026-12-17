@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_url": "https://math.sysu.edu.cn/article/3618",
+      "classification": "opportunity_notice",
+      "body_text_sha256": "ec341c5e62410dad73b3983a5f2aff75b0823b47ef5e85052c05ee6ecdd3f18f",
+      "resources": [
+        {
+          "url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "archive_member": "MCMICM官方规则.pdf",
+          "sha256": "08ba5793d55e239228dc7b12976e9294328ede1b9b91b3ddf90a2d0c1778b70c",
+          "status": "reviewed",
+          "method": "PyMuPDF rendered every page at scale 1.6; each PNG opened with view_image; extracted text cross-check",
+          "scope": "PDF第1至18页全部渲染，逐页视觉核读文字、页面结构与9个机构标识；非仅文本提取。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": 18,
+          "pages_read": 18,
+          "notes": [
+            "规则摘要与各页图示含义见 docs/MEDIA_REVIEW_STATUS.md；渲染证据 runtime_data/media-review/pdf-1/page-01.png 至 page-18.png。",
+            "第4/11页残留邮件提交措辞与第3/11页新增在线提交说明并存；第10页导师段开赛日期写为January 27，与第1/3/7页January 23冲突，未自动修正。"
+          ]
+        },
+        {
+          "url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "archive_member": "AI在竞赛中使用的官方规则.pdf",
+          "sha256": "f11b9ceea65059d7a50a616e0b6a1be2fff3a6fa2ec06346acbdc02ab91bafdb",
+          "status": "reviewed",
+          "method": "PyMuPDF rendered every page at scale 1.6; each PNG opened with view_image; extracted text cross-check",
+          "scope": "PDF第1至2页全部渲染，逐页视觉核读正文、第二页警示框及AI使用报告示例。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": 2,
+          "pages_read": 2,
+          "notes": [
+            "第1页说明偏见、准确性、语境及训练数据限制；第2页要求披露模型与用途、核验事实与引用、避免抄袭，并附AI使用报告。",
+            "正文仍限25页；AI使用报告另附且不计入25页。示例是写法示意，不是所有工具都必须使用。"
+          ]
+        },
+        {
+          "url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "archive_member": "关于2025年美国大学生数学建模竞赛的通知.doc",
+          "sha256": "965e9ea211cac45363dd4b6bf652987f3a33d9417e7d45cbb82fc1c26f846b40",
+          "status": "reviewed",
+          "method": "ai_text_review",
+          "scope": "已核读全部提取文字及日期原始字节；DOC排版/表格视觉未核验",
+          "checked_at": "2026-11-26T09:37:58.498158+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "全文提取文字已读，校内提交1/25另以原DOC UTF-16LE字节对照；未做旧DOC原生渲染，分页、表格与图示视觉仍有缺口。",
+            "DOC译文导师限faculty且禁止学生；PDF第2页允许同校教师、职员或学生。DOC奖学金写1队，PDF第13页写6队。材料差异保留，未选择正确版本。"
+          ]
+        }
+      ],
+      "date_claims": [
+        {
+          "kind": "campus_submission",
+          "label": "校内提交截止（官网正文）",
+          "raw_text": "请在2025年1月22日前，填写附件1",
+          "date": "2025-01-22",
+          "source_url": "https://math.sysu.edu.cn/article/3618",
+          "resource_id": null,
+          "source_location": "官网正文第2段"
+        },
+        {
+          "kind": "campus_submission",
+          "label": "校内提交截止（DOC附件）",
+          "raw_text": "请在2025年1月25日前，填写附件1",
+          "date": "2025-01-25",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "11cbdc635926b5df2ee7bdab5b85fa21",
+          "source_location": "关于2025年美国大学生数学建模竞赛的通知.doc：通知第2段；已对照原DOC字节中的UTF-16LE文字，未完成原生视觉排版核验"
+        },
+        {
+          "kind": "organizer_registration",
+          "label": "主办方报名截止（EST）",
+          "raw_text": "Before 3:00 p.m. EST on Thursday, January 23, 2025.",
+          "date": "2025-01-23",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第1页2025 Contest Dates and Times；第5页重复"
+        },
+        {
+          "kind": "competition_start",
+          "label": "比赛开始（EST，主日期表）",
+          "raw_text": "5:00 p.m. EST on Thursday, January 23, 2025.",
+          "date": "2025-01-23",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第1页2025 Contest Dates and Times；第3、7页相同"
+        },
+        {
+          "kind": "competition_start",
+          "label": "比赛开始（EST，导师活动段原文）",
+          "raw_text": "After the contest begins at 5 p.m. EST on Thursday January 27, 2025",
+          "date": "2025-01-27",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第10页During the Contest - Advisor Activities第1条；保留原日期与星期不一致"
+        },
+        {
+          "kind": "competition_end",
+          "label": "比赛结束（EST）",
+          "raw_text": "8:00 p.m. EST on Monday, January 27, 2025.",
+          "date": "2025-01-27",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第1页日期表；第10、11页停止修改时间"
+        },
+        {
+          "kind": "solution_submission",
+          "label": "论文提交截止（EST）",
+          "raw_text": "9:00 p.m. EST on Monday, January 27, 2025.",
+          "date": "2025-01-27",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第1页日期表；第11页提交条款"
+        },
+        {
+          "kind": "results_release",
+          "label": "成绩公布最迟日期（原文on or before）",
+          "raw_text": "Results will be available on or before May 31, 2025.",
+          "date": "2025-05-31",
+          "source_url": "https://math.sysu.edu.cn/sites/default/files/2024-12/2025%E7%BE%8E%E8%B5%9B%E6%8A%A5%E5%90%8D%E9%80%9A%E7%9F%A5.rar",
+          "resource_id": "5fd472c720d2a3257dcdc9e89400908d",
+          "source_location": "MCMICM官方规则.pdf：第1页日期表"
+        }
+      ],
+      "notes": [
+        "这是2025届竞赛通知的缓存附件核读，不证明仍可报名；正文来源与两份PDF匹配后才可沿用记录。",
+        "校内提交2025-01-22与DOC 2025-01-25属同一用途冲突；主办方报名另列organizer_registration。",
+        "PDF比赛开始两处日期同为EST，Jan23与Jan27有冲突；网页Jan24北京时间与Jan23 EST为同一实际时刻，不据日历日差异判为冲突。",
+        "全部日期只按原文显式年份登记；星期错误、日期冲突均保留，不替来源选正确值。",
+        "DOC回执仅证明全部提取文字和原始日期字节已核读，不证明原生视觉；其他模板/表格及网页外围资源未在本次声明全部视觉核读。",
+        "正文哈希来自本轮共用selected_inventory解析器对先前公开缓存的计算；不是当前在线正文可读证明。"
+      ]
+    },
+    {
+      "source_url": "https://mp.weixin.qq.com/s/o1EXKpc8l2Pa2HV0fqm5Aw",
+      "classification": "historical_report",
+      "body_text_sha256": "0e0bc6a33dc2811cdd1dbb7e603f4a587e874369f39f7822600bf84a36cd500b",
+      "resources": [
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/Br4VlZ1Bx13LYHY8lCvnyArLD3Jq60hv4bPjsRaMHYIiagiarouY6xbbWPgPIC78ichS3A8eHicYic33owLDIK1M0yQ/640?wx_fmt=png",
+          "archive_member": null,
+          "sha256": "b0e4d72f6051607ff5a231adb456a5e26c608f557dcdb4731043199b704edcee",
+          "status": "decorative",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "校徽与校训横幅装饰，已查看；没有报名条件或截止日期。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "装饰横幅，不是活动报名材料。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1ATy2o4P7eInNsOiaf8SAg187MtSoGibMOpGk7qxGoibUBO8BV5zXSrlcyA/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "5435845d0aa60d9601c59a7c5cb703a6ede571cf22b08deda7a32b1cc48ae7a5",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "集体比赛动作与赛事背景板。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1ApLarR9uEsdGibr6OffsjyHDLRS2wreo5YRiak74QIiaMSIWWEqE39dtpw/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "827aaff4ff0701fc5bbb2265c2cc22f4bbd3e0e877c1fbaf3dcfc2a65805adbf",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "集体比赛动作与赛事背景板。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AnkL7nnfQcjGm34iaKeMW0Jd4vVnicGnsnqcuy6SEFk1ueKQ7rr3tFQyA/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "265303486e1bf67402895ee858df849f416c16af72d3b8eef44988f6d0266545",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "单人比赛动作。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AxiavyRiaotsYMZMf1gyH21l76Wdv7PdVicI9CocbScJ2sIG98xlHWCuxg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "77afe3af97d702ab1dddc7115321f2ec2e189889a3054b5767ecdbc55a8e2fdb",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "单人比赛动作。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AlTiaSJQIOWoictUyBhMse4zeFB5o0ENau5NZibSCtqqf4SgqzOSq0pRxQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "290acff191c2422c60ceb581cf89f1be8a9ee565e47190430af1315a2811be99",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "有氧踏板集体动作与踏板器材。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AODeYU92Ria9ZPCciaHPric2MteMmuwyeYdqVj6BZmjYBLnicjic5KwfibSFw/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "ab14ba3831d0ba53c697a628ce335fca60e5f52cfaeb6999f0721d88235fd382",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "双人动作配合。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1A9RE87AmcyeianFgxp1Ud0XugqLuINT4AiaMPM5hic5FcYhjibSvk2N2VUg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "9ce376294d6f83fc684b86002d9c2135cccf54bf7aa1e4da97732de11b3faab7",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "双人动作配合。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_png/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AXj5g6oucbuV9Y0iccu31Hmu2DjSDUkQGaEKr71KSicicniay1AXTicBic9kg/640?wx_fmt=png",
+          "archive_member": null,
+          "sha256": "47f394edfc457702b94e23f6ff6710cd9d3f895d6c55733839c64a946000d0c1",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "备赛情况交流会议。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AsR6eqsgVvIWsEKgliafxpIfLCrYommLic1rjy4V6tcsZXUr9xQI4dp9Q/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "0af74074bc468940fc295bae255427fcf9949a62f607b180a290f92f63d3f5d0",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "室内师生/队伍合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AM13SDqiaJeGqK2oHMqciakrtlcX7m31nIlp4VJbYV5GKcyxu4eOVZArA/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "6c99276a02538bbb6a43a74fce6b33d44a19f0e98b42c7f7634e5f403e16f872",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "指导拉伸训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1APPTGhMCfMxGo6CU19ibXXxiafF6HmYdPVX7n5pFasn5Z4FaDr7HYLDqg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "627f3dd573c4fb7e412a0a49a5aff5d4fa5ed1201a6b51e9de292b7ad7641fd3",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "健身器械训练场景。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AiaFyBibbT2YxTNIkMicOZPctd1bsNt8sr1HwpvbQIY9TaXMfgOpP2z9nw/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "ae33c8b285f0e0c086e3a57fbff729e01ca9874a05611aad4881f29cf8fe59de",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "场地中的动作示范交流。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1A7uEmibw1s5O2ISLzwDjJlzkA9qbrd3nIUtia7l4J6lA6Itvt6jibdEiacQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "0057bd133659a15f477fecbca847a49643bd37ce8bf893a34d88603f2b9ad050",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "托举配合训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1Aj2xF3yKXnUY1mVXG7icxAAhAia0yic0RxAkvYpShOHGx6F3JOrLeibMEAQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "e5f3cfeba29fe68c9d134482d9617e66139c34756f9eba3a7b0214ba186ac251",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "队伍动作指导训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AzjqemA8DibJDgaEPZrKKptH9Ng1Lr8ST3oCVKyS2p514sMhXNu86cvg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "e0b8d784660cb3098e4a8932ef2e4ec21d26688aa47d9c892abe85948d290ac6",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "踏板训练/间歇场景。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1Aic0icDjqMUzvewPnYMOnURVGwGQqv7L1dhjDz9pW6QaUKdE9YUmbdY1w/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "4f651592b311a11cbe9932f730996f03e4160ab3714e51756f89d4292eeb2daa",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "训练垫休息与恢复场景。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AouNJjoBXflC2k3HvdhbtX9UvILr9FeUvDiaMZL6flKEBCYy9aa3bMgQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "138cb992030d849f0fb56500bb7d4b46887b9b11f6ae3feb62b25d3aff8f3a4a",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "整理训练垫及器材。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AOzDmI11QxgpEf71qlmltdErc15IBJBCYIrKwpRC0jEnTEJBp0rhRDQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "217b27c89dd72f5b45267a50c6d65b16ed7092ed49595fe8ced9dd5ff696042d",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "核心与滑动器材训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AwVS50WmgTBSiak8YHEH1g1hBicWDgPlFUib6hOPiaZibVp8m7unIL44nIicg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "3d4ad676195073e53e58cfbe7c0d37c7630fdccf3b9d7a1c9e5418cdcb914e2e",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "靠把训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1ALlMzlQAgiamxeMfCfKiabc0sTQbMYgiaibiaEPicsWRbU89Yh3bbDgLDPRDQ/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "590d5efdbe87dc93a2def4d72fbad94fc9297a90d41598fb2483171214b3592d",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "训练间歇合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AjGOuw5ZzsG8wJjBVeoO0kX64X4ZDSEibA9mxpAaxPib89V79vX8Ttd9Q/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "fb40014cf59e52c3d1db5566ca6bc716fe8da2caf8d11e5778ce82ed25da60bf",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "队伍共同用餐。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1A9k1BmZPNnYuOadSFdZh9ibFVIiaA7sW6hlMyyCCI7Rj3mNqXvianqqFww/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "a0ab3958b175ea744992aa60eab866dde4df0e15a3dd95c85c4a44bd1f3dd07d",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "靠把压腿训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AHgBeibJUFWq356ctIZZaVq88ZuuILqwwJLlkmvTy466uAusVkOLUNyw/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "8487fd950c9f42906d4857f3d7ea35731f65aec04b49bc10c9edff032a1fd37c",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "集体柔韧训练。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AUy3QauwhUy5qfJOchCiaic3Crkn3LF27JL0Ja1gufufFLJ8CQJ3HhHlg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "fe7cc1603b9572595ac13cf9a2366c02a762f5ab88b65079cfd9b2fa9128dba8",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "室外队伍合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1ARxefXPGClfzRpLiakFKNwm1gzvYJwn49BHHhEmujAqbAssLPcIaI6TA/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "9a408641d52e22e205a9372fb4dae10021afd9cb55db3f42abbf886c008dcb77",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "校园队伍合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1A5TqAspFad7j02esRicfjH8OibibKeqv9meiaL1iaZ7iarTXBy8KywfoVtz8g/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "50418d150407771b6bac45c5b110f74489c34c910a26ea2a2d2bf57233febed6",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "校园队伍背面合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1ATxdsCJIwZAywOlFbic0mZGtRQDN86vzaTNkFCpnrTtRDsNKvic40CAbw/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "f69c8aa76f163a200f2c877d1caee88e5ccb449e48704e5d4bc1de84da31d3e7",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "室内训练后合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AL0wQvZ5vKiba7zicRNDUWZeknKcMlic1OUseWQZZD39cSNcIib2ogNcsyg/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "997df20c3df85f47e23bfcc92cf58006ebbeae6dffcf1e4cd9a9d3f7bea44acd",
+          "status": "reviewed",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "纪实照片：已查看完整图片，按内容与正文关系归类；不从照片推断个人身份或报名条件。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "室内训练后合影。"
+          ]
+        },
+        {
+          "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Br4VlZ1Bx127US5QACSicff0HhNmviaO1AibT9GISukmSAHufmrvDPRUJncw4fkAg49iakHPphedRmltZBC3NLLHvA/640?wx_fmt=jpeg",
+          "archive_member": null,
+          "sha256": "7f54d53222540f5e6d6bd55c7cac16bc7403a672d46029c679ff41fac7458f5d",
+          "status": "not_relevant",
+          "method": "Anonymous GET of exact cached article image URL; image decoded to PNG and opened individually with view_image",
+          "scope": "文末公众号关注二维码，已查看并结合相邻正文识别用途；未扫码、未关注、未入群。",
+          "checked_at": "2026-11-26T09:35:10.335778+08:00",
+          "pages_total": null,
+          "pages_read": null,
+          "notes": [
+            "信息类推广图，与赛事报名材料无关；二维码目的地未访问。"
+          ]
+        }
+      ],
+      "date_claims": [],
+      "notes": [
+        "依据此前合法公开缓存正文及本轮匿名获取的30张图片核读：赛事总结/获奖与训练回顾，非当前报名机会；不把队伍名单、合影或结尾欢迎加入表述当作报名通知。",
+        "图片30/30已逐项查看：纪实照片28、装饰横幅1、关注二维码1。原始照片/完整HTML及PDF正文均不入Git。",
+        "视频未核读：原iframe匿名GET返回200、26937字节播放器HTML。仅为播放器，不是媒体成功证据。",
+        "继续匿名读取播放器明确引用的4份JS；qq_video_info脚本要求top URL token，当前公开URL无token，其代码分支为79；未猜测token或cookie。",
+        "实际匿名GET脚本明确的/cgi-bin/video?action=get_mp_video_play_url&vid=wxv_2422822719089328129&token=返回HTTP200 text/html错误页，15977字节；ret=200003，提示登录超时、请重新登录，未返回视频URL、帧或音轨。",
+        "视频保持blocked缺口；未观看，未用缩略图代替，也未把登录错误推断为视频被删。证据见 runtime_data/media-review/video-media-attempt.json、video-media-response.txt、video-script-proof.json、video-info-proof.json。",
+        "当前在线主文章由主任务独立GET观察到302跳转验证码页面；本记录针对此前缓存与图片的核读，不能证明当前在线正文可读取。",
+        "正文哈希来自本轮共用selected_inventory解析器对先前公开缓存的计算；不是当前在线正文可读证明。",
+        "用户后续明确不需要视频核读；当前导入只登记视频并提供原文入口，不计本轮缺口。此前匿名取流登录超时属于历史尝试，不代表视频已观看。"
+      ]
+    }
+  ]
+}

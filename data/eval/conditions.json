@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "kind": "synthetic_contract",
+  "human_gold": false,
+  "as_of": "2026-11-30",
+  "cases": [
+    {
+      "id": "year-match",
+      "text": "仅限2027届本科生报名。",
+      "facts": {
+        "graduation_year": 2027,
+        "education": "本科"
+      },
+      "expected": "pass",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "year-mismatch",
+      "text": "仅限2027届本科生报名。",
+      "facts": {
+        "graduation_year": 2026,
+        "education": "本科"
+      },
+      "expected": "fail",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "year-missing",
+      "text": "仅限2027届本科生报名。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "education-missing",
+      "text": "仅限2027届本科生报名。",
+      "facts": {
+        "graduation_year": 2027
+      },
+      "expected": "unknown",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "cet-boundary",
+      "text": "英语四级成绩不低于425分。",
+      "facts": {
+        "cet4_score": 425
+      },
+      "expected": "pass",
+      "expected_fields": [
+        "cet4_score"
+      ]
+    },
+    {
+      "id": "cet-below",
+      "text": "英语四级成绩不低于425分。",
+      "facts": {
+        "cet4_score": 424
+      },
+      "expected": "fail",
+      "expected_fields": [
+        "cet4_score"
+      ]
+    },
+    {
+      "id": "conflicting-years",
+      "text": "仅限2027届本科生报名。仅限2026届本科生报名。",
+      "facts": {
+        "graduation_year": 2027,
+        "education": "本科"
+      },
+      "expected": "unknown",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "cet-alternative",
+      "text": "英语四级成绩不低于425分或雅思6分。",
+      "facts": {
+        "cet4_score": 400
+      },
+      "expected": "unknown",
+      "expected_fields": []
+    },
+    {
+      "id": "cet-negation",
+      "text": "不要求英语四级成绩。",
+      "facts": {
+        "cet4_score": 0
+      },
+      "expected": "unknown",
+      "expected_fields": []
+    },
+    {
+      "id": "optional-bonus",
+      "text": "英语四级成绩不低于425分者可获得额外加分。",
+      "facts": {
+        "cet4_score": 400
+      },
+      "expected": "unknown",
+      "expected_fields": [
+        "cet4_score"
+      ]
+    },
+    {
+      "id": "rank-fail",
+      "text": "排名前20%。",
+      "facts": {
+        "rank_percent": 21
+      },
+      "expected": "fail",
+      "expected_fields": [
+        "rank_percent"
+      ]
+    },
+    {
+      "id": "deadline-amendment",
+      "text": "报名截止2026年12月3日。报名截止2026年12月5日。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "id": "deadline-future",
+      "text": "报名截止2026年12月3日。",
+      "facts": {},
+      "expected": "pass",
+      "expected_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "id": "deadline-past",
+      "text": "报名截止2026年6月3日。",
+      "facts": {},
+      "expected": "fail",
+      "expected_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "id": "deadline-no-year",
+      "text": "报名截止12月3日。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": []
+    },
+    {
+      "id": "deadline-today",
+      "text": "报名截止2026年11月30日。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "id": "publication-not-deadline",
+      "text": "2026年11月20日发布报名通知，报名截止12月3日。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": []
+    },
+    {
+      "id": "unparsed-course",
+      "text": "仅限2027届本科生且已修读线性代数课程报名。",
+      "facts": {
+        "graduation_year": 2027,
+        "education": "本科"
+      },
+      "expected": "unknown",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    },
+    {
+      "id": "approval",
+      "text": "需学院审核同意后报名。",
+      "facts": {},
+      "expected": "unknown",
+      "expected_fields": []
+    },
+    {
+      "id": "partial-reading",
+      "text": "仅限2027届本科生报名。",
+      "facts": {
+        "graduation_year": 2027,
+        "education": "本科"
+      },
+      "complete": false,
+      "expected": "unknown",
+      "expected_fields": [
+        "graduation_year",
+        "education"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "构造测试活动",
+  "publisher": null,
+  "category_label": "unknown",
+  "published_date": null,
+  "published_at": null,
+  "location": null,
+  "capacity": { "maximum": null, "guaranteed_places": null, "evidence": [] },
+  "deadlines": [],
+  "event_period": { "start_date": null, "end_date": null, "start_at": null, "end_at": null, "timezone": null, "timezone_basis": "unknown", "evidence": [] },
+  "admission_announcement": { "raw_text": null, "normalized_at": null, "timezone": null, "timezone_basis": "unknown", "evidence": [] },
+  "eligibility": [],
+  "required_materials": [],
+  "other_listed_materials": [],
+  "application": { "questionnaire_url": null, "questionnaire_specific_deadline": null, "email": null, "application_form_pdf": null, "evidence_bundle_pdf": null, "evidence_bundle_max_size_raw": null, "evidence_bundle_max_bytes": null, "application_form_filename_template": null, "evidence_bundle_filename_template": null, "email_subject_template": null, "evidence": [] },
+  "costs": { "provided": null, "self_paid": null, "application_fee": null, "evidence": [] },
+  "contact": { "name": null, "phone": null, "email": null, "evidence": [] },
+  "workload_estimate_hours": null,
+  "review_notes": ["构造测试样例，不是真实机会；源文没有提供的字段保留未知。"]
+}

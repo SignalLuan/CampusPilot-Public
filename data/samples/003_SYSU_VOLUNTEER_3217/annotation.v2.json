@@ -1,0 +1,188 @@
+{
+  "title": "计算机学院2025年毕业季志愿者招募通知",
+  "publisher": "计算机学院学工办",
+  "category_label": "校园活动",
+  "published_date": "2025-06-04",
+  "published_at": null,
+  "location": null,
+  "capacity": {
+    "maximum": null,
+    "guaranteed_places": null,
+    "evidence": [
+      {
+        "excerpt": "人数：7人；"
+      },
+      {
+        "excerpt": "人数：10人；"
+      },
+      {
+        "excerpt": "人数：10 人；"
+      },
+      {
+        "excerpt": "人数：约40人；"
+      }
+    ]
+  },
+  "deadlines": [],
+  "event_period": {
+    "start_date": null,
+    "end_date": null,
+    "start_at": null,
+    "end_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": [
+      {
+        "excerpt": "工作时间：6月24日上午7-11点 ；"
+      },
+      {
+        "excerpt": "工作时间：6月24日下午13-17点 ；"
+      },
+      {
+        "excerpt": "工作时间： 6月24日16-18点，6月25日9-17点， 6月26日9-17点或6月27日9-12点。"
+      },
+      {
+        "excerpt": "工作时间：7月2日9-16点"
+      }
+    ]
+  },
+  "admission_announcement": {
+    "raw_text": "后续录用情况将在工作群沟通和公布。",
+    "normalized_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": [
+      {
+        "excerpt": "后续录用情况将在工作群沟通和公布。"
+      }
+    ]
+  },
+  "eligibility": [
+    {
+      "source_number": null,
+      "field": "student_status",
+      "raw_requirement": "因工作需要，拟面向在校生招募一批志愿者，协助学院做好毕业季相关工作，相关要求如下：",
+      "interpretation": "原文明示在校生；不从学院网站归属推断只限本院或某年级。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "因工作需要，拟面向在校生招募一批志愿者，协助学院做好毕业季相关工作，相关要求如下："
+        }
+      ]
+    },
+    {
+      "source_number": 1,
+      "field": "conduct_and_law",
+      "raw_requirement": "思想品德良好，遵纪守法；",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "思想品德良好，遵纪守法；"
+        }
+      ]
+    },
+    {
+      "source_number": 2,
+      "field": "responsibility_and_patience",
+      "raw_requirement": "做事认真负责，积极主动，细心耐心；",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "做事认真负责，积极主动，细心耐心；"
+        }
+      ]
+    },
+    {
+      "source_number": 3,
+      "field": "integrity_attendance_and_work_arrangements",
+      "raw_requirement": "诚实守信，能按时到岗，服从工作安排，",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "诚实守信，能按时到岗，服从工作安排，"
+        }
+      ]
+    },
+    {
+      "source_number": 4,
+      "field": "health",
+      "raw_requirement": "身体健康；",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "身体健康；"
+        }
+      ]
+    },
+    {
+      "source_number": null,
+      "field": "photography_subrole_equipment_and_experience",
+      "raw_requirement": "主要工作职责：需要2人拍摄花絮（能自带设备，有拍摄经验），其余人员协助组织毕业照。",
+      "interpretation": "仅毕业照岗位中的2名花絮拍摄人员需能自带设备、有拍摄经验；不扩展为所有志愿者要求。",
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "主要工作职责：需要2人拍摄花絮（能自带设备，有拍摄经验），其余人员协助组织毕业照。"
+        }
+      ]
+    }
+  ],
+  "required_materials": [],
+  "other_listed_materials": [],
+  "application": {
+    "questionnaire_url": "https://example.org/xxxxxxxxxxxxxxx",
+    "questionnaire_specific_deadline": null,
+    "email": null,
+    "application_form_pdf": null,
+    "evidence_bundle_pdf": null,
+    "evidence_bundle_max_size_raw": null,
+    "evidence_bundle_max_bytes": null,
+    "application_form_filename_template": null,
+    "evidence_bundle_filename_template": null,
+    "email_subject_template": null,
+    "evidence": [
+      {
+        "excerpt": "符合条件者，请填写以下问卷报名，并扫问卷最后的二维码进入工作群，方便联系。后续录用情况将在工作群沟通和公布。"
+      },
+      {
+        "excerpt": "报名链接：https://example.org/xxxxxxxxxxxxxxx"
+      }
+    ]
+  },
+  "costs": {
+    "provided": null,
+    "self_paid": null,
+    "application_fee": null,
+    "evidence": []
+  },
+  "contact": {
+    "name": "甲老师",
+    "phone": "000-00000000",
+    "email": "sample2xxxxx@example.org",
+    "evidence": [
+      {
+        "excerpt": "（联系人：甲老师，联系电话：000-00000000，联系邮箱：sample2xxxxx@example.org）"
+      }
+    ]
+  },
+  "workload_estimate_hours": null,
+  "review_notes": [
+    "这是AI辅助建立并逐项对照公开原文的参考标注，仍待真实人工复核；不是模型抽取测试输出，没有调用评测模型API。",
+    "正文未给出明确报名截止或问卷专属截止；deadlines为空数组，questionnaire_specific_deadline为null。各岗位服务时间不得替代申请截止。",
+    "标题有2025年，但各工作时间原句仅列月日与点数，未单独写年份；本参考保留全部原始班次，未生成确定年月日或时间戳。",
+    "四个岗位包含多天、多班次；学位服回收时间中有或字。不能把最早和最晚服务时刻合成所有人必需连续到岗的活动段或工时。event_period归一化字段与workload_estimate_hours因此保留null。",
+    "毕业照岗位7人，学院毕业典礼岗位10人，学位服回收岗位10人，档案整理岗位约40人。最后一项为约数且跨岗是否可重复报名未知，未相加为精确总容量或保录人数。",
+    "毕业照岗位中仅2名拍摄花絮人员要求能自带设备、有拍摄经验；其余组织协助岗位不自动继承此条件。",
+    "四条编号报名条件完整保留，包括第3条原文末尾逗号；主观品行、耐心、健康及服从安排仍须人工判断，不评估任何个人。",
+    "后续录用情况在工作群沟通和公布，原文没有公布日期或录用后确认截止。问卷链接来自官方正文，未访问问卷、二维码或工作群。",
+    "学院按工作时长、工作强度和工作表现出具公益服务证明；这不是明确的报酬、费用减免或确定小时数。费用与材料要求均未知；未把未知写成免费或无需材料。",
+    "本轮用户已授权保留官网公开报名联系信息，contact已恢复姓名、电话与可见邮箱；网页发布人署名继续省略。同一邮箱锚点的可见文字sample2xxxxx@example.org与HTML链接目标sample1xxxxxx@example.org不一致，未推断正确地址，待人工确认；联系邮箱不是原文明示的报名投递邮箱，application.email仍为null。",
+    "通知正文已完整核对；网页分享二维码省略，未访问外部问卷及问卷末工作群二维码，未接触志愿者或毕业生名单、个人材料。",
+    "2025年历史公告；不据此声称当前可报名、延期、实际举办或任何个人符合资格。",
+    "四个岗位分别列有地点，location单值仍保留null；notice_details.json按四个岗位直接展示各自时间、地点、人数和职责，避免拼成伪原文或统一地点。annotation_info.json保留为本轮前的历史复核记录。"
+  ]
+}

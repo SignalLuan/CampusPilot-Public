@@ -1,0 +1,292 @@
+{
+  "title": "中山大学遥感科学与技术学院 “2026年全国优秀大学生夏令营”报名通知",
+  "publisher": "中山大学遥感科学与技术学院",
+  "category_label": "学术夏令营",
+  "published_date": "2026-06-17",
+  "published_at": null,
+  "location": "中山大学珠海校区",
+  "capacity": {
+    "maximum": 60,
+    "guaranteed_places": null,
+    "evidence": [
+      {
+        "excerpt": "确定不超过60名的学员资格"
+      }
+    ]
+  },
+  "deadlines": [
+    {
+      "kind": "application_materials_submission",
+      "raw_text": "2026年6月29日中午12:00前",
+      "date": "2026-06-29",
+      "normalized_at": "2026-06-29T12:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "timezone_basis": "context_inferred",
+      "applies_to": "报名申请人提交邮件材料",
+      "evidence": [
+        {
+          "excerpt": "在2026年6月29日中午12:00前发送至电子邮箱sample3xxxxxx@example.org。"
+        }
+      ]
+    },
+    {
+      "kind": "admitted_participant_confirmation",
+      "raw_text": "2026年7月3日晚上20:00前",
+      "date": "2026-07-03",
+      "normalized_at": "2026-07-03T20:00:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "timezone_basis": "context_inferred",
+      "applies_to": "获准参营的营员",
+      "evidence": [
+        {
+          "excerpt": "营员确认入营：2026年7月3日晚上20:00前，填写确定入营回执，并向报名邮箱发送确认入营邮件sample3xxxxxx@example.org。"
+        }
+      ]
+    }
+  ],
+  "event_period": {
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-13",
+    "start_at": null,
+    "end_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": [
+      {
+        "excerpt": "珠海校区参营：2026年7月11-13日，日程安排另行通知。"
+      }
+    ]
+  },
+  "admission_announcement": {
+    "raw_text": "2026年7月上旬",
+    "normalized_at": null,
+    "timezone": null,
+    "timezone_basis": "unknown",
+    "evidence": [
+      {
+        "excerpt": "参营名单公布：2026年7月上旬"
+      }
+    ]
+  },
+  "eligibility": [
+    {
+      "source_number": 1,
+      "field": "conduct_education_and_cohort",
+      "raw_requirement": "拥护中国共产党的领导，愿为社会主义现代化建设服务，品德良好，遵纪守法的全国高校本科三年级在校生（2027年本科毕业生）。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "拥护中国共产党的领导，愿为社会主义现代化建设服务，品德良好，遵纪守法的全国高校本科三年级在校生（2027年本科毕业生）。"
+        }
+      ]
+    },
+    {
+      "source_number": 2,
+      "field": "major_research_intent_and_ability",
+      "raw_requirement": "遥感、测绘、地理学、海洋科学、海洋工程、人工智能、生态学、大气科学、计算机技术、数学、物理等相关专业，有志于从事遥感与测绘领域的科研工作，并有较强的学习和研究能力。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "遥感、测绘、地理学、海洋科学、海洋工程、人工智能、生态学、大气科学、计算机技术、数学、物理等相关专业，有志于从事遥感与测绘领域的科研工作，并有较强的学习和研究能力。"
+        }
+      ]
+    },
+    {
+      "source_number": 3,
+      "field": "academic_ranking_and_exception",
+      "raw_requirement": "学习成绩优异，本科前三年（或前5学期）总评成绩排名在本校同年级本专业前20%之内；对有出色的科研成果者，其学习成绩标准可适度放宽。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "学习成绩优异，本科前三年（或前5学期）总评成绩排名在本校同年级本专业前20%之内；对有出色的科研成果者，其学习成绩标准可适度放宽。"
+        }
+      ]
+    },
+    {
+      "source_number": 4,
+      "field": "english",
+      "raw_requirement": "英语水平良好。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "英语水平良好。"
+        }
+      ]
+    },
+    {
+      "source_number": 5,
+      "field": "selection_and_capacity",
+      "raw_requirement": "学院根据报名学生的专业背景、学业成绩、推荐信等材料进行审核评价，确定不超过60名的学员资格，邀请前往中山大学珠海校区参营。",
+      "interpretation": null,
+      "assessment": "requires_manual_review",
+      "evidence": [
+        {
+          "excerpt": "学院根据报名学生的专业背景、学业成绩、推荐信等材料进行审核评价，确定不超过60名的学员资格，邀请前往中山大学珠海校区参营。"
+        }
+      ]
+    }
+  ],
+  "required_materials": [
+    {
+      "name": "夏令营申请表（附件1）",
+      "raw_requirement": "中山大学遥感科学与技术学院“2026年全国优秀大学生夏令营”申请表（附件1，须本人签名）；",
+      "count": null,
+      "signature": "本人签名",
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": true,
+      "note": null,
+      "evidence": [
+        {
+          "excerpt": "中山大学遥感科学与技术学院“2026年全国优秀大学生夏令营”申请表（附件1，须本人签名）；"
+        }
+      ]
+    },
+    {
+      "name": "材料真实性证明（附件2）",
+      "raw_requirement": "申请人签名的《材料真实性证明》（附件2，须本人签名）；",
+      "count": null,
+      "signature": "本人签名",
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": true,
+      "note": null,
+      "evidence": [
+        {
+          "excerpt": "申请人签名的《材料真实性证明》（附件2，须本人签名）；"
+        }
+      ]
+    },
+    {
+      "name": "成绩单和成绩百分比排名",
+      "raw_requirement": "本科前三年（或前5学期）成绩单、本年级或本专业总评成绩百分比排名（均须以教务部门公章或院系教务公章等形式认证）；",
+      "count": null,
+      "signature": null,
+      "certification": "教务部门公章或院系教务公章等形式认证",
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": true,
+      "note": null,
+      "evidence": [
+        {
+          "excerpt": "本科前三年（或前5学期）成绩单、本年级或本专业总评成绩百分比排名（均须以教务部门公章或院系教务公章等形式认证）；"
+        }
+      ]
+    },
+    {
+      "name": "英语水平证明材料",
+      "raw_requirement": "英语水平证明材料（四、六级英语成绩单，托福、雅思等证书）；",
+      "count": null,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [
+        "四、六级英语成绩单",
+        "托福",
+        "雅思等证书"
+      ],
+      "mandatory_for_all_applicants": true,
+      "note": null,
+      "evidence": [
+        {
+          "excerpt": "英语水平证明材料（四、六级英语成绩单，托福、雅思等证书）；"
+        }
+      ]
+    },
+    {
+      "name": "专家书面推荐信（附件3）",
+      "raw_requirement": "专家书面推荐信2份（附件3）。",
+      "count": 2,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [],
+      "mandatory_for_all_applicants": true,
+      "note": "原文未指定推荐人的职称要求。",
+      "evidence": [
+        {
+          "excerpt": "专家书面推荐信2份（附件3）。"
+        }
+      ]
+    }
+  ],
+  "other_listed_materials": [
+    {
+      "name": "其他证明材料",
+      "raw_requirement": "其他证明材料（正式发表的学术论文首页复印件、专利证书、各类获奖证书复印件等）；",
+      "count": null,
+      "signature": null,
+      "certification": null,
+      "accepted_examples": [
+        "正式发表的学术论文首页复印件",
+        "专利证书",
+        "各类获奖证书复印件"
+      ],
+      "mandatory_for_all_applicants": null,
+      "note": "公告未明确无此类成果时是否影响报名，不推定人人必交或选交。",
+      "evidence": [
+        {
+          "excerpt": "其他证明材料（正式发表的学术论文首页复印件、专利证书、各类获奖证书复印件等）；"
+        }
+      ]
+    }
+  ],
+  "application": {
+    "questionnaire_url": "https://example.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "questionnaire_specific_deadline": null,
+    "email": "sample3xxxxxx@example.org",
+    "application_form_pdf": "申请表单独一个PDF",
+    "evidence_bundle_pdf": "证明材料按照申请材料顺序整合为一个PDF文件",
+    "evidence_bundle_max_size_raw": "不超过20M",
+    "evidence_bundle_max_bytes": null,
+    "application_form_filename_template": "2026年夏令营申请表-姓名",
+    "evidence_bundle_filename_template": "2026年夏令营-姓名-证明材料",
+    "email_subject_template": "2026年夏令营-姓名-报名手机号码",
+    "evidence": [
+      {
+        "excerpt": "1、申请人完成问卷填写（复制网页链接或手机扫描下方二维码：https://example.org/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      {
+        "excerpt": "2、申请人准备相关材料后（包括需要签字和盖章的部分），将申请表（单独一个PDF）和证明材料（按照申请材料顺序整合为一个PDF文件，文件大小不超过20M），在2026年6月29日中午12:00前发送至电子邮箱sample3xxxxxx@example.org。申请表PDF文件命名格式位“2026年夏令营申请表-姓名”，证明材料PDF文件命名格式为“2026年夏令营-姓名-证明材料”，邮件标题为“2026年夏令营-姓名-报名手机号码”。"
+      },
+      {
+        "excerpt": "*注：只填写报名问卷，在规定时间内不提交申请材料，或是材料不全者，视为报名信息不完整，不予受理。"
+      }
+    ]
+  },
+  "costs": {
+    "provided": "在营期间住宿、早午晚餐，不含提前到达或延后离开部分",
+    "self_paid": "往返交通以及其他费用",
+    "application_fee": null,
+    "evidence": [
+      {
+        "excerpt": "本次夏令营免费提供在营期间的住宿、早午晚餐（不含提前到达或延后离开部分），所有营员住宿为2人/间，男女生分开。营员参加夏令营的往返交通以及其他费用等一律自理。"
+      }
+    ]
+  },
+  "contact": {
+    "name": "乙老师",
+    "phone": "0756-3668354",
+    "email": "sample3xxxxxx@example.org",
+    "evidence": [
+      {
+        "excerpt": "联系人：乙老师"
+      },
+      {
+        "excerpt": "联系电话：0756-3668354"
+      },
+      {
+        "excerpt": "联系邮箱：sample3xxxxxx@example.org"
+      }
+    ]
+  },
+  "workload_estimate_hours": null,
+  "review_notes": [
+    "此文件是公开源文的人工构造契约回归样例，不是模型输出或新的真实机会记录。",
+    "截止时间按中国本地语境推断为 Asia/Shanghai，原文未明确写时区。",
+    "原文名单公布为7月上旬，确认截止为7月3日20:00；不自行修改，须向主办方核实。",
+    "科研能力、排名放宽与英语良好等条件须人工判断；不进行个人资格评估。",
+    "未读取活动安排图片、附件内容与报名表单。"
+  ]
+}

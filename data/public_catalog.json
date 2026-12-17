@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "data_mode": "reviewed_public_samples",
+  "samples": [
+    {
+      "id": "001_SYSU_1697",
+      "directory": "001_SYSU_1697",
+      "annotation_file": "annotation.v2.json",
+      "annotation_status": "reference_reviewed",
+      "model_tested": true
+    },
+    {
+      "id": "002_SYSU_DRAWING_136",
+      "directory": "002_SYSU_DRAWING_136",
+      "annotation_file": "annotation.v2.json",
+      "annotation_status": "reference_reviewed",
+      "model_tested": false
+    },
+    {
+      "id": "003_SYSU_VOLUNTEER_3217",
+      "directory": "003_SYSU_VOLUNTEER_3217",
+      "annotation_file": "annotation.v2.json",
+      "annotation_status": "reference_reviewed",
+      "model_tested": false
+    }
+  ]
+}
