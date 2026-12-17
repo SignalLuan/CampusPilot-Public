@@ -2,7 +2,7 @@
 
 # Documentation
 
-Start with [local setup](../README.en.md#run-locally) or choose a topic below.
+Start with [local setup](../README.md#run-locally) or choose a topic below.
 
 | Question | Guides |
 | --- | --- |

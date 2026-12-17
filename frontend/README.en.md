@@ -2,7 +2,7 @@
 
 # CampusPilot frontend
 
-The Chinese Next.js interface reads data from a local FastAPI service. It covers public opportunities, accounts, personal matching, subscriptions, the assistant and action tracking. See the [project overview](../README.en.md) for capabilities and limitations.
+The Chinese Next.js interface reads data from a local FastAPI service. It covers public opportunities, accounts, personal matching, subscriptions, the assistant and action tracking. See the [project overview](../README.md) for capabilities and limitations.
 
 ## Installation and startup
 

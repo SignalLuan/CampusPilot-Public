@@ -2,7 +2,7 @@
 
 # Environment settings
 
-The [example file](../.env.example) lists the settings below. The app does not automatically load the root `.env`. Follow [local setup](../README.en.md#run-locally) to set variables before startup.
+The [example file](../.env.example) lists the settings below. The app does not automatically load the root `.env`. Follow [local setup](../README.md#run-locally) to set variables before startup.
 
 ```dotenv
 DEEPSEEK_API_KEY=
